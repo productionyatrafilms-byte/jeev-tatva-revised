@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pranam</title>
+    <link rel="stylesheet" href="./assets/plugins/swiper/swiper-bundle.min.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="./assets/css/shapes.css">
+    <link rel="stylesheet" href="./assets/css/types.css">
+    <link rel="stylesheet" href="./assets/css/pranam.css">
+</head>
+
+<body id="body">
+
+    <div id="langSelect">
+        <div id="language">
+            <label><input type="radio" onclick="val('English')" name="lang" id="en" value="English">
+                <span>E</span>
+            </label>
+            <label><input type="radio" onclick="val('Hindi')" name="lang" id="hi" value="Hindi">
+                <span>H</span>
+            </label>
+            <label><input type="radio" onclick="val('Gujrati')" name="lang" id="gu" value="Gujrati">
+                <span>G</span>
+            </label>
+        </div>
+    </div>
+
+    <img class="page-bg" src="./assets/images/common/background.png" alt="">
+
+    <div class="main-container">
+        <div class="stage">
+            <img class="stage-spacer" src="./assets/images/common/stage-spacer.png" alt="">
+
+            <div class="t-sky"><img src="./assets/images/types/scene/sky.png" alt="Sky"></div>
+            <div class="t-sun" id="tSun"><span class="t-sun-glow"></span><span class="t-sun-white"></span></div>
+            <div class="t-mountain"><img class="t-mountain-img" src="./assets/images/types/scene/mountain.png" alt="Mountains"></div>
+            <div class="t-hills"><div class="t-hills-turn"><img class="t-hills-img t-hills-land" src="./assets/images/types/scene/hills.svg" alt=""><img class="t-hills-img t-hills-zoom" src="./assets/images/types/scene/hills-zoom.svg" alt=""></div></div>
+            <div class="t-forest"><img src="./assets/images/types/scene/forest.png" alt="Forest"></div>
+
+            <a class="stage-item pranam-back" href="types.html#table"><img src="./assets/images/common/back-button.png" alt="Back to Types of Jeev"></a>
+            <div class="stage-item pranam-card"><img src="./assets/images/common/pranam-img.png" alt="Card"></div>
+            <div class="stage-item pranam-disc"></div>
+            <div class="stage-item pranam-ring"></div>
+            <div class="stage-item pranam-video">
+                <video src="./assets/videos/pranam.mp4" preload="auto" autoplay muted loop playsinline></video>
+            </div>
+            <h1 class="stage-item pranam-title"><span class="english">Pranam</span><span class="hindi">Pranam</span><span class="gujrati">Pranam</span></h1>
+            <a class="stage-item home-pill" href="index.html#home">
+                <img src="./assets/images/common/home-btn-1.png" alt="Home">
+                <span class="home-pill-label"><span class="english">HOME</span><span class="hindi">HOME</span><span class="gujrati">HOME</span></span>
+            </a>
+        </div>
+    </div>
+
+    <script src="./assets/plugins/swiper/swiper-bundle.min.js"></script>
+    <script src="./assets/js/jquery-3.7.1.js"></script>
+    <script src="./assets/js/data.js"></script>
+    <script src="./assets/js/custom.js"></script>
+    <script src="./assets/js/pranam.js"></script>
+</body>
+
+</html>

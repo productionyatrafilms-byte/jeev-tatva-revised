@@ -1,0 +1,198 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    height: 100%;
+}
+
+::-webkit-scrollbar {
+    display: none;
+}
+
+body {
+    margin: 0;
+    position: relative;
+    font-family: Poppins;
+    min-height: 100%;
+    overflow: hidden auto;
+}
+
+/* Page wrapper — the Kaussagg shell.
+   min-height (never height) means the box is at least the screen and grows
+   past it only when the content demands, so the page scrolls ONLY on overflow.
+   This is the one place vh is allowed in the project. */
+
+.main-container {
+    width: 100%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-content: space-between;
+    flex-wrap: wrap;
+    min-height: 100vh;
+}
+
+/* top right language toggle: white outlined pill, selected language is a solid white circle */
+#langSelect {
+    position: absolute;
+    left: 87.7083%;
+    top: 2.6042vw;
+    width: 8.9063vw;
+    z-index: 999999;
+}
+
+#language {
+    position: relative;
+    box-sizing: border-box;
+    width: 100%;
+    border: 0.1563vw solid #ffffff;
+    border-radius: 12.6042vw;
+}
+
+#language::before {
+    content: "";
+    display: block;
+    padding-top: 30.8%;
+}
+
+#language label {
+    position: absolute;
+    top: 0.2276vw;
+    width: 2.3281vw;
+    cursor: pointer;
+}
+
+#language label:nth-child(1) { left: 0.3094vw; }
+#language label:nth-child(2) { left: 3.1615vw; }
+#language label:nth-child(3) { left: 6.0156vw; }
+
+#language label input {
+    display: none;
+}
+
+#language label span {
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding-bottom: 0.2vw;
+    border: 0.1563vw solid #ffffff;
+    border-radius: 50%;
+    background-color: transparent;
+    font-family: "Baloo", "Baloo 2", "Arial Rounded MT Bold", Arial, sans-serif;
+    font-size: 1.875vw;
+    line-height: 2.0833vw;
+    color: #ffffff;
+}
+
+#language label::after {
+    content: "";
+    display: block;
+    padding-top: 94.2%;
+}
+
+#language label span {
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+}
+
+#language input:checked + span {
+    background-color: #ffffff;
+    border-color: #ffffff;
+    color: #71a51d;
+}
+
+/* ---------- Page background ----------
+   Direct child of <body>, OUTSIDE .main-container, exactly like Kaussagg's
+   bg2.png. With the background-color on <body> these are the only two things
+   outside the wrapper, so no white bars can ever appear — at any window size,
+   and across the whole scrollable height when the page does overflow. */
+
+.page-bg {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+/* ---------- Stage ----------
+   stage-spacer.png is a transparent PNG that gives .stage its height. Every
+   other child is position:absolute and adds no height, so WITHOUT THE SPACER
+   the stage collapses to 0 and overflow:hidden clips the whole page. Do not
+   remove it, and do not swap it for aspect-ratio.
+
+   SIZE IT TO THE CONTENT EXTENT, NOT THE FRAME.
+   A Figma frame usually has dead space above the topmost element and below the
+   bottom one. Including it makes the page taller than the artwork and forces a
+   scrollbar on every desktop browser (a maximised 1920x1080 screen gives only
+   ~937px of viewport). Measure the topmost and bottommost visible elements:
+
+       spacer height = bottom_of_lowest - top_of_highest
+
+   and measure every vertical % from that top edge, not from the frame's 0.
+   Example: a 1920x1080 frame whose art spans y 59..964 gets a 1920x905 spacer.
+
+   Regenerate with:  python make-spacer.py 1920 905
+
+   This is why Kaussagg fits the screen — its height comes from the artwork
+   that is actually there. */
+
+.stage {
+    width: 100%;
+    position: relative;
+    line-height: 0;
+    overflow: hidden;
+}
+
+.stage-spacer {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+/* Elements placed freely inside the stage */
+
+.stage-item {
+    position: absolute;
+    height: auto;
+    line-height: 0;
+}
+
+.stage-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+@font-face {
+    font-family: "ITF Devanagari";
+    src: url("../../fonts/ITFDevanagari-Bold.ttf") format("truetype");
+    font-weight: 700;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Noto Sans Gujarati";
+    src: url("../../fonts/NotoSansGujarati-Bold.ttf") format("truetype");
+    font-weight: 700;
+    font-display: swap;
+}
+
+.main-container .hindi {
+    font-family: "ITF Devanagari", sans-serif;
+    font-weight: 700;
+}
+
+.main-container .gujrati {
+    font-family: "Noto Sans Gujarati", sans-serif;
+    font-weight: 700;
+}

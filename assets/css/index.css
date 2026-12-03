@@ -1,0 +1,356 @@
+@font-face {
+    font-family: "Passion One";
+    src: url("../../fonts/PassionOne-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Poetsen One";
+    src: url("../../fonts/PoetsenOne-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-display: swap;
+}
+
+:root {
+    --page-bg-color: #b2f3ff;
+    --title-plate-start: #75e0f9;
+    --title-plate: rgba(63, 208, 244, 0.52);
+    --title-from: #f3e45c;
+    --title-to: #c11a31;
+    --bubble-text: #b82521;
+    --start-text: #cc7542;
+    --shadow-soft: 0 0.2083vw 0.2083vw rgba(0, 0, 0, 0.25);
+    --move: 2.2s cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+body {
+    background-color: var(--page-bg-color);
+}
+
+.hindi,
+.gujrati {
+    display: none;
+}
+
+:where(.stage) img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.layer-sky,
+.sun,
+.layer-hills,
+.layer-pond,
+.layer-trees,
+.layer-foliage,
+.water-shadow-wide,
+.water-shadow-narrow,
+.bubble,
+.title,
+.start-btn,
+.back-btn {
+    position: absolute;
+    height: auto;
+    line-height: 0;
+}
+
+.layer-sky,
+.sun,
+.layer-hills,
+.layer-pond,
+.layer-trees,
+.layer-foliage {
+    transform-origin: 0 0;
+    will-change: transform;
+    transition: transform var(--move);
+}
+
+.layer-hills img,
+.layer-pond .pond-base {
+    filter: blur(0.0234vw);
+}
+
+.layer-pond .pond-lotus,
+.layer-pond .water-shadow-wide,
+.layer-pond .water-shadow-narrow {
+    position: absolute;
+}
+
+.bubble {
+    transform: translate(-50%, -50%);
+    transition: transform 1.6s cubic-bezier(0.34, 1.3, 0.64, 1);
+}
+
+.bubble-label {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    white-space: nowrap;
+    text-align: center;
+    font-family: "Poetsen One", "Arial Rounded MT Bold", sans-serif;
+    color: var(--bubble-text);
+}
+
+/* ---------- Title ---------- */
+
+.title {
+    left: 29.7391%;
+    top: 9.7222%;
+    width: 40.5219%;
+    padding: 1.0990vw 0;
+    border-radius: 3.75vw;
+    background-color: var(--title-plate-start);
+    box-shadow: var(--shadow-soft);
+    text-align: center;
+    transition: left var(--move), top var(--move), width var(--move), padding var(--move), background-color var(--move);
+}
+
+.title-text {
+    font-family: "Poetsen One", "Arial Rounded MT Bold", sans-serif;
+    font-size: 6.6667vw;
+    line-height: 7.6456vw;
+    background: linear-gradient(to bottom, var(--title-from), var(--title-to) 89.904%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0 0.2083vw 0.1042vw rgba(0, 0, 0, 0.25));
+    transition: font-size var(--move), line-height var(--move);
+}
+
+.stage[data-state="landing"] .title,
+.stage[data-state="home"] .title {
+    left: 38.9583%;
+    width: 22.0833%;
+    padding: 0.5990vw 0;
+    background-color: var(--title-plate);
+}
+
+.stage[data-state="landing"] .title { top: 13.7037%; }
+.stage[data-state="home"] .title { top: 11.2963%; }
+
+.stage[data-state="landing"] .title-text,
+.stage[data-state="home"] .title-text {
+    font-size: 3.9063vw;
+    line-height: 4.1667vw;
+}
+
+/* ---------- Start button ---------- */
+
+.start-btn {
+    left: 45.1042%;
+    top: 42.5463%;
+    width: 9.7917%;
+    cursor: pointer;
+    transition: opacity 0.8s ease;
+}
+
+.start-label {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 1.89%;
+    bottom: 53.46%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Poetsen One", "Arial Rounded MT Bold", sans-serif;
+    font-weight: 700;
+    font-size: 2.5vw;
+    line-height: 3vw;
+    color: var(--start-text);
+    white-space: nowrap;
+}
+
+.stage[data-state="landing"] .start-btn,
+.stage[data-state="home"] .start-btn {
+    opacity: 0;
+    pointer-events: none;
+}
+
+/* ---------- Back button ---------- */
+
+.back-btn {
+    left: 3.75%;
+    top: 5.0926%;
+    width: 3.1068%;
+    cursor: pointer;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.8s ease;
+}
+
+.stage[data-state="home"] .back-btn {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+/* ---------- Generated layer geometry (start / landing / home) ---------- */
+
+.layer-sky { left: -1.3542%; top: 0.463%; width: 102.7083%; }
+.stage[data-state="start"] .layer-sky { transform: translate(-29.2596%, -29.2524%) scale(1.58519); }
+.sun { left: 40.9896%; top: 41.2963%; width: 18.0729%; }
+.stage[data-state="start"] .sun { transform: translate(-54.4672%, -25.9365%) scale(2.08646); }
+.layer-hills { left: 0.0%; top: -0.0926%; width: 103.75%; }
+.stage[data-state="start"] .layer-hills { transform: translate(-57.9368%, -57.8558%) scale(2.15813); }
+.layer-pond { left: 0.0%; top: -0.0926%; width: 103.75%; }
+.stage[data-state="start"] .layer-pond { transform: translate(-55.4528%, -55.4528%) scale(2.10906); }
+.layer-trees { left: -0.0521%; top: 0.0%; width: 101.4583%; }
+.stage[data-state="start"] .layer-trees { transform: translate(-32.7567%, -35.1628%) scale(1.65349); }
+.layer-foliage { left: -1.6146%; top: 0%; width: 103.0208%; }
+.stage[data-state="start"] .layer-foliage { transform: translate(-32.6137%, -34.9677%) scale(1.65015); }
+.water-shadow-wide { left: 35.3916%; top: 77.4877%; width: 4.6185%; }
+.water-shadow-narrow { left: 18.9257%; top: 76.7738%; width: 3.8153%; }
+.bubble-characteristics { left: 31.7771%; top: 40.7184%; width: 12.4297%; }
+.stage:not([data-state="home"]) .bubble-characteristics { transform: translate(15.3594vw, 22.8988vw) translate(-50%, -50%) scale(0.09887); }
+.bubble-characteristics .bubble-label { font-size: 1.4583vw; line-height: 1.7708vw; left: 50.2019%; top: 51.2116%; }
+.bubble-praan { left: 47.0884%; top: 33.1325%; width: 8.4137%; }
+.stage:not([data-state="home"]) .bubble-praan { transform: translate(1.0416vw, 26.8468vw) translate(-50%, -50%) scale(0.09738); }
+.bubble-praan .bubble-label { font-size: 1.4583vw; line-height: 1.7708vw; left: 49.7017%; top: 50%; }
+.bubble-paryapti { left: 52.9116%; top: 51.4279%; width: 10.6225%; }
+.stage:not([data-state="home"]) .bubble-paryapti { transform: translate(-4.4010vw, 17.3262vw) translate(-50%, -50%) scale(0.09833); }
+.bubble-paryapti .bubble-label { font-size: 1.875vw; line-height: 2.2396vw; left: 50.9452%; top: 49.7637%; }
+.bubble-types { left: 64.6586%; top: 35.8992%; width: 12.4297%; }
+.stage:not([data-state="home"]) .bubble-types { transform: translate(-15.3854vw, 25.4084vw) translate(-50%, -50%) scale(0.09887); }
+.bubble-types .bubble-label { font-size: 1.4583vw; line-height: 1.7708vw; left: 49.7981%; top: 48.7884%; }
+
+/* ---------- Lotuses: bud -> bloom crossfade ---------- */
+
+.lotus-bud-1, .lotus-bud-2, .lotus-bud-3, .lotus-bud-4, .lotus-bud-5, .lotus-bud-6,
+.lotus-bloom-1, .lotus-bloom-2, .lotus-bloom-3, .lotus-bloom-4, .lotus-bloom-5, .lotus-bloom-6 {
+    position: absolute;
+    height: auto;
+    line-height: 0;
+    transition: opacity 1.4s ease;
+}
+
+.lotus-bloom-1, .lotus-bloom-2, .lotus-bloom-3, .lotus-bloom-4, .lotus-bloom-5, .lotus-bloom-6 {
+    opacity: 0;
+}
+
+.stage[data-state="home"] .lotus-bloom-1,
+.stage[data-state="home"] .lotus-bloom-2,
+.stage[data-state="home"] .lotus-bloom-3,
+.stage[data-state="home"] .lotus-bloom-4,
+.stage[data-state="home"] .lotus-bloom-5,
+.stage[data-state="home"] .lotus-bloom-6 {
+    opacity: 1;
+}
+
+.stage[data-state="home"] .lotus-bud-1,
+.stage[data-state="home"] .lotus-bud-2,
+.stage[data-state="home"] .lotus-bud-3,
+.stage[data-state="home"] .lotus-bud-4,
+.stage[data-state="home"] .lotus-bud-5,
+.stage[data-state="home"] .lotus-bud-6 {
+    opacity: 0;
+}
+
+.lotus-bud-1 { left: 45.4317%; top: 73.5163%; width: 5.3715%; }
+.lotus-bloom-1 { left: 42.4699%; top: 73.6502%; width: 11.5211%; }
+.lotus-bud-2 { left: 67.4699%; top: 72.2668%; width: 2.761%; }
+.lotus-bloom-2 { left: 66.0141%; top: 72.4007%; width: 5.7731%; }
+.lotus-bud-3 { left: 60.0653%; top: 76.2383%; width: 2.2339%; }
+.lotus-bloom-3 { left: 58.8604%; top: 76.2383%; width: 4.7189%; }
+.lotus-bud-4 { left: 36.6215%; top: 73.6948%; width: 1.8574%; }
+.lotus-bloom-4 { left: 35.6677%; top: 73.7394%; width: 3.7651%; }
+.lotus-bud-5 { left: 29.4679%; top: 79.0049%; width: 2.7359%; }
+.lotus-bloom-5 { left: 28.012%; top: 79.0942%; width: 5.7229%; }
+.lotus-bud-6 { left: 20.1054%; top: 73.7394%; width: 1.3303%; }
+.lotus-bloom-6 { left: 19.3524%; top: 73.8286%; width: 2.8865%; }
+
+.stage.no-transition *,
+.stage.no-transition {
+    transition: none !important;
+}
+
+.stage[data-state="home"] .bubble-characteristics,
+.stage[data-state="home"] .bubble-praan,
+.stage[data-state="home"] .bubble-paryapti,
+.stage[data-state="home"] .bubble-types {
+    cursor: pointer;
+}
+
+.bubble-label {
+    user-select: none;
+}
+
+.layer-sky,
+.sun,
+.layer-hills,
+.layer-trees,
+.layer-foliage,
+.title {
+    pointer-events: none;
+}
+
+.start-btn::before {
+    content: "";
+    display: block;
+    padding-top: 84.0426%;
+}
+
+.start-btn .shape-start {
+    position: absolute;
+    left: 2.1277%;
+    top: 0;
+    width: 95.5674%;
+}
+
+/* ---------- Layer art: frame-sized images inside the original layer boxes ----------
+   The layer boxes keep the Figma sizes (hills/pond 1992x1082, trees 1948x1075, foliage 1978x1081);
+   the exported images are frame sized (1920x1080), so each one is placed inside its box. */
+
+.layer-hills::before,
+.layer-pond::before {
+    content: "";
+    display: block;
+    padding-top: 54.3173%;
+}
+
+.layer-trees::before {
+    content: "";
+    display: block;
+    padding-top: 55.1848%;
+}
+
+.layer-foliage::before {
+    content: "";
+    display: block;
+    padding-top: 54.6511%;
+}
+
+.layer-hills img,
+.layer-pond .pond-base {
+    position: absolute;
+    left: 0;
+    top: 0.0924%;
+    width: 96.3855%;
+}
+
+.layer-trees img {
+    position: absolute;
+    left: 0.0513%;
+    top: 0;
+    width: 98.5626%;
+}
+
+.layer-foliage img {
+    position: absolute;
+    left: 1.5672%;
+    top: 0;
+    width: 97.0678%;
+}
+
+
+
+/* labels appear while the bubbles grow (the bubble scale already shrinks them) */
+.bubble-label {
+    opacity: 0;
+    transition: opacity 0.8s ease 0.6s;
+}
+
+.stage[data-state="home"] .bubble-label {
+    opacity: 1;
+}

@@ -1,0 +1,325 @@
+@font-face {
+    font-family: "Poetsen One";
+    src: url("../../fonts/PoetsenOne-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Passion One";
+    src: url("../../fonts/PassionOne-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Momo Trust Display";
+    src: url("../../fonts/MomoTrustDisplay-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-display: swap;
+}
+
+:root {
+    --page-bg-color: #b2f3ff;
+    --slide-text: #b75630;
+    --title-text: #b82521;
+    --tab-label: #4d4d4d;
+    --tab-number: #0b0b0b;
+}
+
+body {
+    background-color: var(--page-bg-color);
+}
+
+.hindi,
+.gujrati {
+    display: none;
+}
+
+:where(.stage) img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.layer-sky,
+.points-circle,
+.layer-hills,
+.layer-trees,
+.layer-foliage,
+.top-foliage-right,
+.top-foliage-left,
+.title-plate,
+.home-btn,
+.arrow-next,
+.arrow-prev,
+.side-tab {
+    position: absolute;
+    height: auto;
+    line-height: 0;
+}
+
+.layer-hills img {
+    filter: blur(0.0234vw);
+}
+
+.top-foliage-right img,
+.top-foliage-left img {
+    filter: blur(0.1042vw);
+}
+
+/* ---------- Slider inside the circle ---------- */
+
+.points-circle {
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.points-swiper {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+}
+
+.points-swiper .swiper-slide {
+    width: 125.2%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 5.4688vw;
+    line-height: normal;
+}
+
+.slide-text {
+    text-align: center;
+    white-space: nowrap;
+    font-family: "Passion One", "Impact", sans-serif;
+    font-size: 2.5vw;
+    line-height: 3.0208vw;
+    color: var(--slide-text);
+}
+
+.slide-text-wrap {
+    width: 82.1%;
+    white-space: normal;
+}
+
+/* ---------- Title plate ---------- */
+
+.title-plate {
+    padding: 1.0938vw 0;
+    border-radius: 3.75vw;
+    background: radial-gradient(farthest-side at 50% 50%, rgba(251, 222, 174, 0.89) 0%, rgba(255, 249, 240, 0.97) 27.404%, rgba(251, 232, 200, 0.985) 74.519%, rgba(248, 216, 160, 1) 96.635%);
+    box-shadow: 0 0.2083vw 0.2083vw rgba(0, 0, 0, 0.25);
+    text-align: center;
+}
+
+.title-plate-text {
+    font-family: "Poetsen One", "Arial Rounded MT Bold", sans-serif;
+    font-size: 2.8646vw;
+    line-height: 4.1667vw;
+    color: var(--title-text);
+    text-shadow: 0 0.2083vw 0.2083vw rgba(0, 0, 0, 0.25);
+}
+
+/* ---------- Buttons ---------- */
+
+.home-btn,
+.arrow-next,
+.arrow-prev {
+    cursor: pointer;
+}
+
+.arrow-next,
+.arrow-prev {
+    transition: opacity 0.4s ease;
+}
+
+.arrow-next.swiper-button-disabled,
+.arrow-prev.swiper-button-disabled {
+    opacity: 0;
+    pointer-events: none;
+}
+
+/* ---------- Side tabs ---------- */
+
+.side-tab {
+    display: block;
+    overflow: hidden;
+    filter: drop-shadow(0 0.2083vw 0.1042vw rgba(0, 0, 0, 0.25));
+    text-decoration: none;
+}
+
+.tab-inner {
+    position: relative;
+    display: flow-root;
+    width: 100%;
+    transition: transform 0.5s ease;
+}
+
+.side-tab:hover .tab-inner,
+.side-tab:focus-visible .tab-inner {
+    transform: translateX(-58.0645%);
+}
+
+.tab-pill {
+    position: absolute;
+    left: 72.85%;
+    right: -64.52%;
+    top: 0;
+    bottom: 0.13%;
+    background-color: #ffffff;
+    border-radius: 1.9766vw 0 0 1.9766vw;
+}
+
+.tab-circle {
+    position: relative;
+    width: 3.3385vw;
+    margin: 0.3073vw 0 0.3125vw 12.0781vw;
+}
+
+.tab-number {
+    position: absolute;
+    left: 13.6573vw;
+    top: 1.9198vw;
+    transform: translate(-50%, -50%);
+    font-family: "Momo Trust Display", "Arial Black", sans-serif;
+    font-size: 1.875vw;
+    line-height: 1.6146vw;
+    color: var(--tab-number);
+}
+
+.tab-label {
+    position: absolute;
+    left: 100.32%;
+    top: 17.11%;
+    bottom: 9.21%;
+    width: 55.16%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-family: "Passion One", "Impact", sans-serif;
+    font-size: 1.875vw;
+    line-height: 1.6vw;
+    color: var(--tab-label);
+}
+
+.tab-label-small {
+    font-size: 1.6667vw;
+    line-height: 1.45vw;
+}
+
+/* ---------- Geometry ---------- */
+
+.layer-sky { left: -1.3542%; top: 0.463%; width: 102.7083%; }
+.points-circle { left: 29.3229%; top: 25.9259%; width: 41.4062%; }
+.layer-hills { left: -24.1146%; top: -11.5133%; width: 153.4896%; }
+.layer-trees { left: -3.0208%; top: -5.3015%; width: 108.3854%; }
+.layer-foliage { left: -4.7396%; top: -4.9334%; width: 110.0521%; }
+.top-foliage-right { left: 59.6875%; top: -36.7593%; width: 45.7292%; }
+.top-foliage-left { left: -9.9479%; top: -36.6667%; width: 45.7292%; }
+.title-plate { left: 29.375%; top: 10.3704%; width: 41.25%; }
+.home-btn { left: 3.2292%; top: 4.0741%; width: 4.5833%; }
+.arrow-next { left: 75.2604%; top: 51.8519%; width: 5.9948%; }
+.arrow-prev { left: 18.6979%; top: 51.8519%; width: 5.9948%; }
+.side-tab-1 { left: 83.8542%; top: 35.8333%; width: 16.1458%; }
+.side-tab-2 { left: 83.8542%; top: 44.1667%; width: 16.1458%; }
+.side-tab-3 { left: 83.8542%; top: 52.5%; width: 16.1458%; }
+.side-tab-4 { left: 83.8542%; top: 60.8333%; width: 16.1458%; }
+
+/* ---------- Per-tab label geometry ---------- */
+
+.side-tab-1 .tab-label { left: 100.32%; top: 17.11%; bottom: 9.21%; width: 55.16%; }
+.side-tab-2 .tab-label { left: 111.61%; top: 22.37%; bottom: 25%; width: 27.1%; white-space: nowrap; font-size: 1.875vw; line-height: 2.1vw; }
+.side-tab-3 .tab-label { left: 110.97%; top: 22.4%; bottom: 24.97%; width: 36.13%; white-space: nowrap; font-size: 1.875vw; line-height: 2.1vw; }
+.side-tab-4 .tab-label { left: 103.87%; top: 25.03%; bottom: 27.6%; width: 50.65%; white-space: nowrap; font-size: 1.6667vw; line-height: 1.8667vw; }
+
+/* only the visible parts of a tab react to the pointer */
+
+.side-tab {
+    pointer-events: none;
+}
+
+.tab-pill,
+.tab-circle,
+.tab-number,
+.tab-label {
+    pointer-events: auto;
+}
+
+/* ---------- Tab number discs (plain CSS) ---------- */
+
+.tab-circle {
+    display: block;
+    border-radius: 50%;
+}
+
+.tab-circle::before {
+    content: "";
+    display: block;
+    padding-top: 100%;
+}
+
+.tab-circle-1 { background-color: #60e4f5; }
+.tab-circle-2 { background-color: #ffb62e; }
+.tab-circle-3 { background-color: #ff8299; }
+.tab-circle-4 { background-color: #acd977; }
+
+.points-circle {
+    background-color: #fffef7;
+}
+
+.points-circle::before {
+    content: "";
+    display: block;
+    padding-top: 100%;
+}
+
+/* ---------- Layer art: frame-sized images inside the original layer boxes ---------- */
+
+.layer-hills::before {
+    content: "";
+    display: block;
+    padding-top: 54.3173%;
+}
+
+.layer-trees::before {
+    content: "";
+    display: block;
+    padding-top: 55.1848%;
+}
+
+.layer-foliage::before {
+    content: "";
+    display: block;
+    padding-top: 54.6511%;
+}
+
+.layer-hills img {
+    position: absolute;
+    left: 0;
+    top: 0.0924%;
+    width: 96.3855%;
+}
+
+.layer-trees img {
+    position: absolute;
+    left: 0.0513%;
+    top: 0;
+    width: 98.5626%;
+}
+
+.layer-foliage img {
+    position: absolute;
+    left: 1.5672%;
+    top: 0;
+    width: 97.0678%;
+}
+
+/* layer boxes at the exact Figma positions of the point page */
+.layer-hills { top: -8.8889%; }
+.layer-trees,
+.layer-foliage { top: -3.3333%; }
