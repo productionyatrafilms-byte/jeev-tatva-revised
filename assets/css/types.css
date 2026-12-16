@@ -44,15 +44,11 @@ body {
     height: auto;
 }
 
-
 .stage.no-transition * {
     transition: none !important;
 }
 
-
-/* ---------- Scene layers (one set of layers, two zoom levels) ---------- */
-
-.t-sky,
+/* ---------- Scene layers (one set of layers, two zoom levels) ---------- */.t-sky,
 .t-sun,
 .t-circle,
 .t-mountain,
@@ -61,11 +57,11 @@ body {
 .t-rock,
 .t-forest,
 .t-title,
+.t-nextpill,
 .t-table,
 .t-arrow,
 .t-home,
-.t-back,
-.side-tab {
+.t-back {
     position: absolute;
     height: auto;
     line-height: 0;
@@ -380,7 +376,9 @@ body {
     pointer-events: none;
 }
 
+
 .stage[data-state="inner"][data-screen="sansari"] .t-circle::after,
+.stage[data-state="inner"][data-screen="sukshma"] .t-circle::after,
 .stage[data-state="inner"][data-screen="panch"] .t-circle::after {
     opacity: 1;
 }
@@ -417,7 +415,6 @@ body {
     pointer-events: auto;
 }
 
-
 /* ---------- Arrow shaped buttons ---------- */
 
 .t-arrow-btn,
@@ -453,8 +450,6 @@ body {
     font-size: 1.6667vw;
     line-height: 1.8vw;
 }
-
-
 
 /* ---------- Captions (rise from below the screen) ---------- */
 
@@ -493,6 +488,7 @@ body {
 }
 
 .stage[data-state="inner"][data-screen="sansari"] .t-capsw-sansari,
+.stage[data-state="inner"][data-screen="sukshma"] .t-capsw-sukshma,
 .stage[data-state="inner"][data-screen="panch"] .t-capsw-panch {
     opacity: 1;
 }
@@ -568,7 +564,6 @@ body {
     transition-delay: 0s;
 }
 
-
 /* ---------- Table ---------- */
 
 .t-table {
@@ -609,7 +604,6 @@ body {
     box-shadow: 0 0.2083vw 0 #d04444;
     text-align: center;
 }
-
 
 .t-tbl-head-0 { border-radius: 1.5625vw 0 0 0; }
 .t-tbl-head-4 { border-radius: 0 1.5625vw 0 0; }
@@ -698,7 +692,6 @@ body {
     font-size: 1.5885vw;
 }
 
-
 /* ---------- Arrows / back / home ---------- */
 
 .t-arrow {
@@ -750,127 +743,8 @@ body {
 .stage[data-state="inner"] .t-home { opacity: 0; pointer-events: none; }
 .stage[data-state="inner"] .t-back { opacity: 1; pointer-events: auto; }
 
-.side-tab {
-    z-index: 11;
-}
-
-
-/* ---------- Side tabs ---------- */
-
-.side-tab {
-    display: block;
-    overflow: hidden;
-    filter: drop-shadow(0 0.2083vw 0.1042vw rgba(0, 0, 0, 0.25));
-    text-decoration: none;
-}
-
-.tab-inner {
-    position: relative;
-    display: flow-root;
-    width: 100%;
-    transition: transform 0.5s ease;
-}
-
-.side-tab:hover .tab-inner,
-.side-tab:focus-visible .tab-inner {
-    transform: translateX(-58.0645%);
-}
-
-.tab-pill {
-    position: absolute;
-    left: 72.85%;
-    right: -64.52%;
-    top: 0;
-    bottom: 0.13%;
-    background-color: #ffffff;
-    border-radius: 1.9766vw 0 0 1.9766vw;
-}
-
-.tab-circle {
-    position: relative;
-    width: 3.3385vw;
-    margin: 0.3073vw 0 0.3125vw 12.0781vw;
-}
-
-.tab-number {
-    position: absolute;
-    left: 13.6573vw;
-    top: 1.9198vw;
-    transform: translate(-50%, -50%);
-    font-family: "Momo Trust Display", "Arial Black", sans-serif;
-    font-size: 1.875vw;
-    line-height: 1.6146vw;
-    color: var(--tab-number);
-}
-
-.tab-label {
-    position: absolute;
-    left: 100.32%;
-    top: 17.11%;
-    bottom: 9.21%;
-    width: 55.16%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    font-family: "Passion One", "Impact", sans-serif;
-    font-size: 1.875vw;
-    line-height: 1.6vw;
-    color: var(--tab-label);
-}
-
-.tab-label-small {
-    font-size: 1.6667vw;
-    line-height: 1.45vw;
-}
-
 /* ---------- Per-tab label geometry ---------- */
 
-.side-tab-1 .tab-label { left: 100.32%; top: 17.11%; bottom: 9.21%; width: 55.16%; }
-.side-tab-2 .tab-label { left: 111.61%; top: 22.37%; bottom: 25%; width: 27.1%; white-space: nowrap; font-size: 1.875vw; line-height: 2.1vw; }
-.side-tab-3 .tab-label { left: 110.97%; top: 22.4%; bottom: 24.97%; width: 36.13%; white-space: nowrap; font-size: 1.875vw; line-height: 2.1vw; }
-.side-tab-4 .tab-label { left: 103.87%; top: 25.03%; bottom: 27.6%; width: 50.65%; white-space: nowrap; font-size: 1.6667vw; line-height: 1.8667vw; }
-
-/* only the visible parts of a tab react to the pointer */
-
-.side-tab {
-    pointer-events: none;
-}
-
-.tab-pill,
-.tab-circle,
-.tab-number,
-.tab-label {
-    pointer-events: auto;
-}
-
-
-.side-tab-1 .tab-label { left: 100.32%; top: 17.11%; bottom: 9.21%; width: 55.16%; }
-.side-tab-2 .tab-label { left: 111.61%; top: 22.37%; bottom: 25%; width: 27.1%; white-space: nowrap; font-size: 1.875vw; line-height: 2.1vw; }
-.side-tab-3 .tab-label { left: 110.97%; top: 22.4%; bottom: 24.97%; width: 36.13%; white-space: nowrap; font-size: 1.875vw; line-height: 2.1vw; }
-.side-tab-4 .tab-label { left: 103.87%; top: 25.03%; bottom: 27.6%; width: 50.65%; white-space: nowrap; font-size: 1.6667vw; line-height: 1.8667vw; }
-.side-tab-1 { left: 83.8542%; top: 35.8333%; width: 16.1458%; }
-.side-tab-2 { left: 83.8542%; top: 44.1667%; width: 16.1458%; }
-.side-tab-3 { left: 83.8542%; top: 52.5%; width: 16.1458%; }
-.side-tab-4 { left: 83.8542%; top: 60.8333%; width: 16.1458%; }
-/* only the visible parts of a tab react to the pointer */
-
-.side-tab {
-    pointer-events: none;
-}
-
-.tab-pill,
-.tab-circle,
-.tab-number,
-.tab-label {
-    pointer-events: auto;
-}
-.tab-circle { display: block; border-radius: 50%; }
-.tab-circle::before { content: ""; display: block; padding-top: 100%; }
-.tab-circle-1 { background-color: #60e4f5; }
-.tab-circle-2 { background-color: #ffb62e; }
-.tab-circle-3 { background-color: #ff8299; }
-.tab-circle-4 { background-color: #acd977; }
 .t-sky { left: -0.1042%; top: 0.0000%; width: 100.1042%; }
 .stage[data-state="inner"] .t-sky { transform: translate(-29.1883%, -24.9074%) scale(1.58481); }
 .t-sun { left: 42.6562%; top: 33.3333%; width: 14.7396%; }
@@ -895,14 +769,14 @@ body {
 .t-title-landing { left: 34.0625%; top: 15.0000%; width: 31.8750%; }
 .t-title-landing::before { padding-top: 16.8301%; }
 .t-title-landing .t-title-text { font-size: 2.8646vw; line-height: 1.2; left: 0.5208vw; }
-.t-title-sansari { left: 34.8958%; top: 3.7963%; width: 30.2083%; }
-.t-title-sansari::before { padding-top: 22.7586%; }
+.t-title-sansari { left: 29.5833%; top: 3.7963%; width: 40.8333%; }
+.t-title-sansari::before { padding-top: 16.8367%; }
 .t-title-sansari .t-title-text { font-size: 2.0833vw; line-height: 1.2; }
-.t-title-sukshma { left: 34.8958%; top: 3.7963%; width: 30.2083%; }
-.t-title-sukshma::before { padding-top: 22.7586%; }
+.t-title-sukshma { left: 29.5833%; top: 3.7963%; width: 40.8333%; }
+.t-title-sukshma::before { padding-top: 16.8367%; }
 .t-title-sukshma .t-title-text { font-size: 2.5000vw; line-height: 1.2; }
-.t-title-panch { left: 34.8958%; top: 3.7963%; width: 30.2083%; }
-.t-title-panch::before { padding-top: 22.7586%; }
+.t-title-panch { left: 29.5833%; top: 3.7963%; width: 40.8333%; }
+.t-title-panch::before { padding-top: 16.8367%; }
 .t-title-panch .t-title-text { font-size: 2.0833vw; line-height: 1.2; }
 .t-title-pa { left: 33.1250%; top: 3.7963%; width: 33.7500%; }
 .t-title-pa::before { padding-top: 20.3704%; }
@@ -991,3 +865,71 @@ body {
 .t-tbl-back { left: 18.9583%; top: 88.7037%; width: 11.3542%; }
 .t-tbl-next { left: 70.2083%; top: 88.7037%; width: 11.3542%; }
 .t-summary { left: 37.2315%; top: 52.9833%; width: 25.5370%; }
+
+/* ---------- Video screens: the circle becomes a rectangular picture box ---------- */
+
+.stage[data-state="inner"]:is([data-screen="sansari"], [data-screen="sukshma"], [data-screen="panch"]) .t-circle {
+    left: 28.9063%;
+    top: 21.3889%;
+    width: 42.2396%;
+    border-radius: 2.0833vw;
+    z-index: 6;
+}
+
+.stage[data-state="inner"]:is([data-screen="sansari"], [data-screen="sukshma"], [data-screen="panch"]) .t-circle::before {
+    padding-top: 72.2565%;
+}
+
+.stage[data-state="inner"]:is([data-screen="sansari"], [data-screen="sukshma"], [data-screen="panch"]) .t-circle::after {
+    border: 0.3125vw solid #ffffff;
+    border-radius: 2.0833vw;
+}
+
+.stage[data-state="inner"]:is([data-screen="sansari"], [data-screen="sukshma"], [data-screen="panch"]) .t-photo-frame::before {
+    padding-top: 72.2565%;
+}
+
+/* Sukshma caption: wider and a little taller, the sentences are longer */
+.t-capsw.t-capsw-sukshma { left: 28.9063%; top: 77.5%; width: 42.2396%; }
+.t-capsw-sukshma::before { padding-top: 25%; }
+.t-capsw-sukshma .t-cap-text {
+    width: 94%;
+    font-size: 1.6667vw;
+    line-height: 1.9vw;
+}
+
+/* ---------- Next-topic pills (appear on the last slide of a topic) ---------- */
+
+.t-nextpill {
+    z-index: 10;
+    box-sizing: border-box;
+    left: 74.2%;
+    top: 49.9565%;
+    width: 17.5%;
+    transform: translateY(-50%);
+    padding: 0.6vw 1vw;
+    border-radius: 3.75vw;
+    background: linear-gradient(-84deg, rgb(110, 154, 55) 13.226%, rgb(158, 213, 87) 49.221%, rgb(100, 141, 45) 120.75%);
+    box-shadow: 0 0.2083vw 0.2083vw rgba(0, 0, 0, 0.25);
+    text-align: center;
+    text-decoration: none;
+    font-family: "Passion One", "Impact", sans-serif;
+    font-size: 1.875vw;
+    line-height: 2.1vw;
+    color: #ffffff;
+    text-shadow: 0 0.2083vw 0.2083vw rgba(0, 0, 0, 0.25);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.5s ease;
+}
+
+.t-nextpill .english,
+.t-nextpill .hindi,
+.t-nextpill .gujrati {
+    display: inline;
+}
+
+.t-nextpill.is-visible {
+    opacity: 1;
+    pointer-events: auto;
+}

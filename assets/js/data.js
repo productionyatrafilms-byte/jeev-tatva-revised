@@ -55,28 +55,28 @@ window.JEEV_TEXT = {
     text: [
       {
         en: "Jeev has knowledge",
-        hi: "जीव में ज्ञान होता है",
-        gj: "જીવમાં જ્ઞાન હોય છે",
+        hi: "जीव में ज्ञान होता है।",
+        gj: "જીવને જ્ઞાન હોય છે",
       },
       {
-        en: "Jeev possesses Praan<br>(Pran means life forces: 5 senses,<br>3 Bal - Man-Vachan-Kaay Bal,<br>Shwasoshwas, Ayushya)",
-        hi: "जीव में प्राण होते हैं<br>(प्राण अर्थात् जीवन शक्तियाँ: 5 इन्द्रियाँ,<br>3 बल - मन-वचन-काय बल,<br>श्वासोश्वास, आयुष्य)",
-        gj: "જીવમાં પ્રાણ હોય છે<br>(પ્રાણ એટલે જીવનશક્તિઓ: 5 ઇન્દ્રિયો,<br>3 બળ - મન-વચન-કાય બળ,<br>શ્વાસોશ્વાસ, આયુષ્ય)",
+        en: "Jeev possesses Praan (Pran means life forces: 5 senses, 3 Bal - Man-Vachan-Kaay Bal, Shwasoshwas, Ayushya)",
+        hi: "जीव में प्राण होते हैं (प्राण का अर्थ है जीवन शक्ति: 5 इंद्रियाँ, 3 बल - मन-वचन-काय बल, श्वासोश्वास, आयुष्य)",
+        gj: "જીવને પ્રાણ  હોય છે (પ્રાણ એટલે જીવન શક્તિ: 5 ઇન્દ્રિયો, 3 બળ‍- મન-વચન-કાય બળ, શ્વસોશ્વાસ, આયુષ્ય)",
       },
       {
-        en: "Jeev experiences<br>happiness and sorrow",
-        hi: "जीव सुख और<br>दुःख का अनुभव करता है",
-        gj: "જીવ સુખ અને<br>દુઃખનો અનુભવ કરે છે",
+        en: "Jeev experiences happiness and sorrow",
+        hi: "जीव सुख और दुःख का अनुभव कर सकता है",
+        gj: "જીવ સુખ અને દુઃખનો અનુભવ કરી શકે છે.",
       },
       {
-        en: "Jeev are classified into 2 types:<br>(1) Mukt (Liberated or free from all Karmas)<br>(2) Sansari (Bound by Karmas)",
-        hi: "जीव दो प्रकार के होते हैं:<br>(1) मुक्त (सभी कर्मों से मुक्त)<br>(2) संसारी (कर्मों से बँधे हुए)",
-        gj: "જીવના બે પ્રકાર છે:<br>(1) મુક્ત (બધા કર્મોથી મુક્ત)<br>(2) સંસારી (કર્મોથી બંધાયેલા)",
+        en: "Jeev are classified into 2 types: (1) Mukt (Liberated or free from all Karmas) (2) Sansari (Bound by Karmas)",
+        hi: "जीव को 2 प्रकारों में विभाजित किया जाता है : (1) मुक्त (सभी कर्मों से मुक्त), (2) संसारी (कर्मों से बंधा हुआ)।",
+        gj: "જીવને 2 પ્રકારમાં વિભાજિત કરવામાં આવે છે : (1) મુક્ત (તમામ કર્મોથી મુક્ત), (2) સંસારી (કર્મોથી બંધાયેલ).",
       },
       {
-        en: "1. Characteristics of Jeev",
-        hi: "1. जीव के लक्षण",
-        gj: "1. જીવનાં લક્ષણો",
+        en: "Characteristics of Jeev",
+        hi: "जीव के लक्षण",
+        gj: "જીવનાં લક્ષણો",
       },
     ],
   },
@@ -84,29 +84,29 @@ window.JEEV_TEXT = {
   praan: {
     text: [
       {
-        en: "Praan means life force which gives  special abilities to Jeev",
-        hi: "प्राण वह जीवन शक्ति है जो जीव को विशेष क्षमताएँ देती है",
-        gj: "પ્રાણ એ જીવનશક્તિ છે જે જીવને વિશેષ ક્ષમતાઓ આપે છે",
+        en: "Pran means the life force that gives a Jeev special abilities.",
+        hi: "प्राण का अर्थ है वह जीवन-शक्ति, जो जीव को विशेष क्षमताएँ प्रदान करती है।",
+        gj: "પ્રાણ એટલે જીવનશક્તિ, જે જીવને વિશેષ ક્ષમતાઓ આપે છે.",
       },
       {
         en: "2 Types of Praan",
-        hi: "प्राण के 2 प्रकार",
-        gj: "પ્રાણના 2 પ્રકાર",
+        hi: "2 प्रकार के प्राण",
+        gj: "પ્રાણ ના 2 પ્રકાર",
       },
       {
-        en: "1. Dravya Praan",
-        hi: "1. द्रव्य प्राण",
-        gj: "1. દ્રવ્ય પ્રાણ",
+        en: "Dravya Praan",
+        hi: "द्रव्य प्राण",
+        gj: "દ્રવ્ય પ્રાણ",
       },
       {
-        en: "2. Bhaav Praan",
-        hi: "2. भाव प्राण",
-        gj: "2. ભાવ પ્રાણ",
+        en: "Bhaav Praan",
+        hi: "भाव प्राण ",
+        gj: "ભાવ પ્રાણ",
       },
       {
         en: "Characteristics",
-        hi: "लक्षण",
-        gj: "લક્ષણો",
+        hi: "विशेषताएँ",
+        gj: "વિશેષતાઓ",
       },
       {
         en: "Praan and Jeev",
@@ -114,108 +114,118 @@ window.JEEV_TEXT = {
         gj: "પ્રાણ અને જીવ",
       },
       {
-        en: "2. Praan",
-        hi: "2. प्राण",
-        gj: "2. પ્રાણ",
+        en: "Praan",
+        hi: "प्राण",
+        gj: "પ્રાણ",
       },
       {
-        en: "Sparshnendriya(Touch)<br>The ability to feel the sensation of touch",
-        hi: "स्पर्शनेन्द्रिय (स्पर्श)<br>स्पर्श की अनुभूति करने की क्षमता",
-        gj: "સ્પર્શનેન્દ્રિય (સ્પર્શ)<br>સ્પર્શની અનુભૂતિ કરવાની ક્ષમતા",
+        en: "i) Sparshnendriya (Touch):<br>The ability to feel the sensation of touch",
+        hi: "स्पर्शनेन्द्रिय (स्पर्श) :<br>स्पर्श की अनुभूति को महसूस करने की क्षमता",
+        gj: "સ્પર્શનેન્દ્રિય (સ્પર્શ):<br>સ્પર્શની સંવેદના અનુભવવાની ક્ષમતા",
       },
       {
-        en: "Rasnendriya (Taste)<br>The ability to taste",
-        hi: "रसनेन्द्रिय (स्वाद)<br>स्वाद चखने की क्षमता",
-        gj: "રસનેન્દ્રિય (સ્વાદ)<br>સ્વાદ ચાખવાની ક્ષમતા",
+        en: "ii) Rasnendriya (Taste):<br>The ability to taste",
+        hi: "रसनेन्द्रिय (स्वाद) :<br>स्वाद लेने की क्षमता",
+        gj: "રસનેન્દ્રિય (સ્વાદ):<br>સ્વાદ લેવાની ક્ષમતા",
       },
       {
-        en: "Ghranendriya (Smell)<br>The ability to smell",
-        hi: "घ्राणेन्द्रिय (गंध)<br>सूँघने की क्षमता",
-        gj: "ઘ્રાણેન્દ્રિય (ગંધ)<br>સૂંઘવાની ક્ષમતા",
+        en: "iii) Ghranendriya (Smell):<br>The ability to smell",
+        hi: "घ्राणेन्द्रिय (गंध) :<br>सूंघने की क्षमता",
+        gj: "ઘ્રાણેન્દ્રિય (ગંધ):<br>સૂંઘવાની ક્ષમતા",
       },
       {
-        en: "Chakshurindriya (Vision)<br>The ability to see",
-        hi: "चक्षुरिन्द्रिय (दृष्टि)<br>देखने की क्षमता",
-        gj: "ચક્ષુરિન્દ્રિય (દૃષ્ટિ)<br>જોવાની ક્ષમતા",
+        en: "iv) Chakshurindriya (Vision):<br>The ability to see",
+        hi: "चक्षुरिन्द्रिय  :<br>देखने की क्षमता",
+        gj: "ચક્ષુરિન્દ્રિય (દ્રષ્ટિ):<br>જોવાની ક્ષમતા",
       },
       {
-        en: "Shrotrendriya (Hearing)<br>The ability to hear",
-        hi: "श्रोत्रेन्द्रिय (श्रवण)<br>सुनने की क्षमता",
-        gj: "શ્રોત્રેન્દ્રિય (શ્રવણ)<br>સાંભળવાની ક્ષમતા",
+        en: "v) Shrotrendriya (Hearing):<br>The ability to hear",
+        hi: "श्रोत्रेन्द्रिय (श्रवण) :<br>सुनने की क्षमता",
+        gj: "શ્રોત્રેન્દ્રિય(શ્રવણ):<br>સાંભળવાની ક્ષમતા",
       },
       {
-        en: "Man Bal(Mental strength/prowess)<br>The ability to think",
-        hi: "मन बल (मानसिक शक्ति)<br>सोचने की क्षमता",
-        gj: "મન બળ (માનસિક શક્તિ)<br>વિચારવાની ક્ષમતા",
+        en: "vi) Man Bal(Mental strength/prowess):<br>The ability to think",
+        hi: "मन बल  :<br>सोचने की क्षमता",
+        gj: "મન બળ :<br>વિચારવાની ક્ષમતા",
       },
       {
-        en: "Vachan Bal (Speech)<br>The ability to speak",
-        hi: "वचन बल (वाणी)<br>बोलने की क्षमता",
-        gj: "વચન બળ (વાણી)<br>બોલવાની ક્ષમતા",
+        en: "vii) Vachan Bal (Speech):<br>The ability to speak",
+        hi: "वचन बल  :<br>बोलने की क्षमता",
+        gj: "વચન બળ :<br>બોલવાની ક્ષમતા",
       },
       {
-        en: "Kaay Bal (Body)<br>The ability to act",
-        hi: "काय बल (शरीर)<br>कार्य करने की क्षमता",
-        gj: "કાય બળ (શરીર)<br>કાર્ય કરવાની ક્ષમતા",
+        en: "viii) Kaay Bal (Body):<br>The ability to act",
+        hi: "काय बल  :<br>कार्य करने की क्षमता",
+        gj: "કાય બળ :<br>કાર્ય કરવાની ક્ષમતા",
       },
       {
-        en: "Shwasoshwas (Respiration)<br>The ability to inhale &amp; exhale",
-        hi: "श्वासोश्वास (श्वसन)<br>श्वास लेने और छोड़ने की क्षमता",
-        gj: "શ્વાસોશ્વાસ (શ્વસન)<br>શ્વાસ લેવાની અને છોડવાની ક્ષમતા",
+        en: "ix) Shwasoshwas (Respiration) :<br>The ability to inhale &amp; exhale",
+        hi: "श्वासोश्वास :<br>श्वास लेने और छोड़ने की क्षमता",
+        gj: "શ્વાસોશ્વાસ :<br>શ્વાસ લેવાની અને બહાર કાઢવાની ક્ષમતા",
       },
       {
-        en: "Ayushya (Longevity)<br>The ability to live",
-        hi: "आयुष्य (आयु)<br>जीवित रहने की क्षमता",
-        gj: "આયુષ્ય (આયુ)<br>જીવંત રહેવાની ક્ષમતા",
+        en: "x) Ayushya (Longevity):<br>The ability to live",
+        hi: "आयुष्य :<br>जीने की क्षमता",
+        gj: "આયુષ્ય:<br>જીવવાની ક્ષમતા",
       },
       {
-        en: "Darshan (Perception)<br>The power to perceive through the 5 senses",
-        hi: "दर्शन (बोध)<br>5 इन्द्रियों द्वारा बोध करने की शक्ति",
-        gj: "દર્શન (બોધ)<br>5 ઇન્દ્રિયો દ્વારા બોધ કરવાની શક્તિ",
+        en: "i) Darshan (Perception):<br>The power to perceive through the 5 senses",
+        hi: "i) दर्शन :<br>5 इन्द्रियों के माध्यम से अनुभव करने की शक्ति",
+        gj: "i) દર્શન:<br>5 ઈન્દ્રિયો દ્વારા જાણવાની શક્તિ",
       },
       {
-        en: "Gyan (Knowledge)<br>The power to gain Knowledge or to know",
-        hi: "ज्ञान<br>ज्ञान प्राप्त करने या जानने की शक्ति",
-        gj: "જ્ઞાન<br>જ્ઞાન મેળવવાની અથવા જાણવાની શક્તિ",
+        en: "ii) Gyan (Knowledge):<br>The power to gain Knowledge or to know",
+        hi: "ii) ज्ञान :<br>ज्ञान प्राप्त करने या जानने की शक्ति",
+        gj: "ii) જ્ઞાન:<br>જ્ઞાન મેળવવા અથવા જાણવાની શક્તિ",
       },
       {
-        en: "Charitra (Conduct)<br>To behave in a certain manner",
-        hi: "चारित्र (आचरण)<br>एक विशेष प्रकार से व्यवहार करना",
-        gj: "ચારિત્ર (આચરણ)<br>ચોક્કસ રીતે વર્તવું",
+        en: "iii) Charitra (Conduct):<br>The ability to behave in a certain manner",
+        hi: "iii) चारित्र (आचरण) :<br>एक निश्चित तरीके से व्यवहार करने की शक्ति",
+        gj: "iii)  ચારિત્ર (આચારણ):<br>એક નિશ્ચિત રીતે વ્યવહાર કરવાની શક્તિ",
       },
       {
-        en: "Virya (Energy)<br>Power to perform any act",
-        hi: "वीर्य (ऊर्जा)<br>कोई भी कार्य करने की शक्ति",
-        gj: "વીર્ય (ઊર્જા)<br>કોઈપણ કાર્ય કરવાની શક્તિ",
+        en: "iv) Virya (Energy):<br>The power to perform any act",
+        hi: "iv) वीर्य (ऊर्जा) :<br>किसी भी कार्य को करने की शक्ति",
+        gj: "iv ) વીર્ય (ઊર્જા):<br>કોઈપણ કાર્ય કરવાની શક્તિ",
       },
       {
         en: "Jeev possesses Praan",
-        hi: "जीव में प्राण होते हैं",
-        gj: "જીવમાં પ્રાણ હોય છે",
+        hi: "जीव को प्राण होते हैं।",
+        gj: "જીવને  પ્રાણ હોય છે",
       },
       {
         en: "Ajeev does not possess any Praan",
-        hi: "अजीव में कोई प्राण नहीं होता",
-        gj: "અજીવમાં કોઈ પ્રાણ હોતા નથી",
+        hi: "अजीव के पास कोई प्राण नहीं होते।",
+        gj: "અજીવને કોઈ પ્રાણ હોતા નથી.",
       },
       {
         en: "Sansari Jeev possesses Dravya + Bhaav Praan",
-        hi: "संसारी जीव में द्रव्य + भाव प्राण होते हैं",
-        gj: "સંસારી જીવમાં દ્રવ્ય + ભાવ પ્રાણ હોય છે",
+        hi: "संसारी जीव के पास द्रव्य + भाव प्राण होते हैं।",
+        gj: "સંસારી જીવને દ્રવ્ય + ભાવ પ્રાણ હોય છે",
       },
       {
-        en: "Siddha Jeev possesses only Bhaav Praan as Dravya Praan is related to body",
-        hi: "सिद्ध जीव में केवल भाव प्राण होते हैं, क्योंकि द्रव्य प्राण शरीर से संबंधित हैं",
-        gj: "સિદ્ધ જીવમાં ફક્ત ભાવ પ્રાણ હોય છે, કારણ કે દ્રવ્ય પ્રાણ શરીર સાથે સંબંધિત છે",
+        en: "Siddha Jeev possesses only Bhaav Praan, as Dravya Praan is related to the body",
+        hi: "सिद्ध के जीवों के पास केवल भाव प्राण होते हैं, क्योंकि द्रव्य प्राण शरीर से संबंधित हैं।",
+        gj: "સિદ્ધના જીવોને ફ્ક્ત ભાવ પ્રાણ હોય છે, કારણ કે દ્રવ્ય પ્રાણ શરીર સંબંધિત છે",
       },
+    ],
+
+    next: [
+      { en: "Bhaav Praan", hi: "भाव प्राण", gj: "ભાવ પ્રાણ" },
+      { en: "Characteristics", hi: "विशेषताएँ", gj: "વિશેષતાઓ" },
+      { en: "Praan and Jeev", hi: "प्राण और जीव", gj: "પ્રાણ અને જીવ" },
     ],
 
     table: {
       srNo: { en: "SR NO.", hi: "क्र.सं.", gj: "ક્ર.નં." },
-      total: { en: "Total", hi: "कुल", gj: "કુલ" },
+      total: { en: "Praan", hi: "प्राण", gj: "પ્રાણ" },
       columns: [
         {
-          jeev: { en: "Ekendriya", hi: "एकेन्द्रिय", gj: "એકેન્દ્રિય" },
+          jeev: {
+            en: "Ekendriya",
+            hi: "एकेन्द्रिय",
+            gj: "એકેન્દ્રિય",
+          },
           total: "04",
           praan: [
             {
@@ -223,13 +233,29 @@ window.JEEV_TEXT = {
               hi: "स्पर्शनेन्द्रिय",
               gj: "સ્પર્શનેન્દ્રિય",
             },
-            { en: "Kaay Bal", hi: "काय बल", gj: "કાય બળ" },
-            { en: "Shwasoshwas", hi: "श्वासोश्वास", gj: "શ્વાસોશ્વાસ" },
-            { en: "Ayushya", hi: "आयुष्य", gj: "આયુષ્ય" },
+            {
+              en: "Kaay Bal",
+              hi: "कायबल",
+              gj: "કાયબળ",
+            },
+            {
+              en: "Shwasoshwas",
+              hi: "श्वासोश्वास",
+              gj: "શ્વાસોશ્વાસ",
+            },
+            {
+              en: "Ayushya",
+              hi: "आयुष्य",
+              gj: "આયુષ્ય",
+            },
           ],
         },
         {
-          jeev: { en: "Beinderiya", hi: "बेइन्द्रिय", gj: "બેઇન્દ્રિય" },
+          jeev: {
+            en: "Beinderiya",
+            hi: "बेइन्द्रिय",
+            gj: "બેઈન્દ્રિય",
+          },
           total: "06",
           praan: [
             {
@@ -237,15 +263,39 @@ window.JEEV_TEXT = {
               hi: "स्पर्शनेन्द्रिय",
               gj: "સ્પર્શનેન્દ્રિય",
             },
-            { en: "Kaay Bal", hi: "काय बल", gj: "કાય બળ" },
-            { en: "Shwasoshwas", hi: "श्वासोश्वास", gj: "શ્વાસોશ્વાસ" },
-            { en: "Ayushya", hi: "आयुष्य", gj: "આયુષ્ય" },
-            { en: "Rasnendriya", hi: "रसनेन्द्रिय", gj: "રસનેન્દ્રિય" },
-            { en: "Vachan Bal", hi: "वचन बल", gj: "વચન બળ" },
+            {
+              en: "Kaay Bal",
+              hi: "कायबल",
+              gj: "કાયબળ",
+            },
+            {
+              en: "Shwasoshwas",
+              hi: "श्वासोश्वास",
+              gj: "શ્વાસોશ્વાસ",
+            },
+            {
+              en: "Ayushya",
+              hi: "आयुष्य",
+              gj: "આયુષ્ય",
+            },
+            {
+              en: "Rasnendriya",
+              hi: "रसनेन्द्रिय",
+              gj: "રસેનેન્દ્રિય",
+            },
+            {
+              en: "Vachan Bal",
+              hi: "वचन बल",
+              gj: "વચનબળ",
+            },
           ],
         },
         {
-          jeev: { en: "Teindriya", hi: "तेइन्द्रिय", gj: "તેઇન્દ્રિય" },
+          jeev: {
+            en: "Teindriya",
+            hi: "तेइन्द्रिय",
+            gj: "તેઈન્દ્રિય",
+          },
           total: "07",
           praan: [
             {
@@ -253,16 +303,44 @@ window.JEEV_TEXT = {
               hi: "स्पर्शनेन्द्रिय",
               gj: "સ્પર્શનેન્દ્રિય",
             },
-            { en: "Kaay Bal", hi: "काय बल", gj: "કાય બળ" },
-            { en: "Shwasoshwas", hi: "श्वासोश्वास", gj: "શ્વાસોશ્વાસ" },
-            { en: "Ayushya", hi: "आयुष्य", gj: "આયુષ્ય" },
-            { en: "Rasnendriya", hi: "रसनेन्द्रिय", gj: "રસનેન્દ્રિય" },
-            { en: "Vachan Bal", hi: "वचन बल", gj: "વચન બળ" },
-            { en: "Ghranendriya", hi: "घ्राणेन्द्रिय", gj: "ઘ્રાણેન્દ્રિય" },
+            {
+              en: "Kaay Bal",
+              hi: "कायबल",
+              gj: "કાયબળ",
+            },
+            {
+              en: "Shwasoshwas",
+              hi: "श्वासोश्वास",
+              gj: "શ્વાસોશ્વાસ",
+            },
+            {
+              en: "Ayushya",
+              hi: "आयुष्य",
+              gj: "આયુષ્ય",
+            },
+            {
+              en: "Rasnendriya",
+              hi: "रसनेन्द्रिय",
+              gj: "રસનેન્દ્રિય",
+            },
+            {
+              en: "Vachan Bal",
+              hi: "वचनबल",
+              gj: "વચનબળ",
+            },
+            {
+              en: "Ghranendriya",
+              hi: "घ्राणेन्द्रिय",
+              gj: "ઘ્રાણેન્દ્રિય",
+            },
           ],
         },
         {
-          jeev: { en: "Chaurindriya", hi: "चौरिन्द्रिय", gj: "ચૌરિન્દ્રિય" },
+          jeev: {
+            en: "Chaurindriya",
+            hi: "चउरिन्द्रिय",
+            gj: "ચઉરિન્દ્રિય",
+          },
           total: "08",
           praan: [
             {
@@ -270,12 +348,36 @@ window.JEEV_TEXT = {
               hi: "स्पर्शनेन्द्रिय",
               gj: "સ્પર્શનેન્દ્રિય",
             },
-            { en: "Kaay Bal", hi: "काय बल", gj: "કાય બળ" },
-            { en: "Shwasoshwas", hi: "श्वासोश्वास", gj: "શ્વાસોશ્વાસ" },
-            { en: "Ayushya", hi: "आयुष्य", gj: "આયુષ્ય" },
-            { en: "Rasnendriya", hi: "रसनेन्द्रिय", gj: "રસનેન્દ્રિય" },
-            { en: "Vachan Bal", hi: "वचन बल", gj: "વચન બળ" },
-            { en: "Ghranendriya", hi: "घ्राणेन्द्रिय", gj: "ઘ્રાણેન્દ્રિય" },
+            {
+              en: "Kaay Bal",
+              hi: "कायबल",
+              gj: "કાયબળ",
+            },
+            {
+              en: "Shwasoshwas",
+              hi: "श्वासोश्वास",
+              gj: "શ્વાસોશ્વાસ",
+            },
+            {
+              en: "Ayushya",
+              hi: "आयुष्य",
+              gj: "આયુષ્ય",
+            },
+            {
+              en: "Rasnendriya",
+              hi: "रसनेन्द्रिय",
+              gj: "રસનેન્દ્રિય",
+            },
+            {
+              en: "Vachan Bal",
+              hi: "वचनबल",
+              gj: "વચનબળ",
+            },
+            {
+              en: "Ghranendriya",
+              hi: "घ्राणेन्द्रिय",
+              gj: "ઘ્રાણેન્દ્રિય",
+            },
             {
               en: "Chakshurindriya",
               hi: "चक्षुरिन्द्रिय",
@@ -285,9 +387,9 @@ window.JEEV_TEXT = {
         },
         {
           jeev: {
-            en: "Asangni Panchendriya",
-            hi: "असंज्ञी पंचेन्द्रिय",
-            gj: "અસંજ્ઞી પંચેન્દ્રિય",
+            en: "Asangni Panchendriya: (Jeev that do not have a mind)",
+            hi: "असंज्ञी पंचेन्द्रिय : (जिन जीवों के पास मन नहीं होता)",
+            gj: "અસંજ્ઞી પંચેન્દ્રિય : (જે જીવો પાસે મન હોતું નથી)",
           },
           total: "09",
           praan: [
@@ -296,12 +398,36 @@ window.JEEV_TEXT = {
               hi: "स्पर्शनेन्द्रिय",
               gj: "સ્પર્શનેન્દ્રિય",
             },
-            { en: "Kaay Bal", hi: "काय बल", gj: "કાય બળ" },
-            { en: "Shwasoshwas", hi: "श्वासोश्वास", gj: "શ્વાસોશ્વાસ" },
-            { en: "Ayushya", hi: "आयुष्य", gj: "આયુષ્ય" },
-            { en: "Rasnendriya", hi: "रसनेन्द्रिय", gj: "રસનેન્દ્રિય" },
-            { en: "Vachan Bal", hi: "वचन बल", gj: "વચન બળ" },
-            { en: "Ghranendriya", hi: "घ्राणेन्द्रिय", gj: "ઘ્રાણેન્દ્રિય" },
+            {
+              en: "Kaay Bal",
+              hi: "कायबल",
+              gj: "કાયબળ",
+            },
+            {
+              en: "Shwasoshwas",
+              hi: "श्वासोश्वास",
+              gj: "શ્વાસોશ્વાસ",
+            },
+            {
+              en: "Ayushya",
+              hi: "आयुष्य",
+              gj: "આયુષ્ય",
+            },
+            {
+              en: "Rasnendriya",
+              hi: "रसनेन्द्रिय",
+              gj: "રસનેન્દ્રિય",
+            },
+            {
+              en: "Vachan Bal",
+              hi: "वचनबल",
+              gj: "વચનબળ",
+            },
+            {
+              en: "Ghranendriya",
+              hi: "घ्राणेन्द्रिय",
+              gj: "ઘ્રાણેન્દ્રિય",
+            },
             {
               en: "Chakshurindriya",
               hi: "चक्षुरिन्द्रिय",
@@ -316,9 +442,9 @@ window.JEEV_TEXT = {
         },
         {
           jeev: {
-            en: "Sangni Panchendriya",
-            hi: "संज्ञी पंचेन्द्रिय",
-            gj: "સંજ્ઞી પંચેન્દ્રિય",
+            en: "Sangni Panchendriya: (Jeev that have a mind)",
+            hi: "संज्ञी पंचेन्द्रिय : (जिन जीवों के पास मन होता है)",
+            gj: "સંજ્ઞી પંચેન્દ્રિય : (જે જીવ પાસે મન હોય છે)",
           },
           total: "10",
           praan: [
@@ -327,12 +453,36 @@ window.JEEV_TEXT = {
               hi: "स्पर्शनेन्द्रिय",
               gj: "સ્પર્શનેન્દ્રિય",
             },
-            { en: "Kaay Bal", hi: "काय बल", gj: "કાય બળ" },
-            { en: "Shwasoshwas", hi: "श्वासोश्वास", gj: "શ્વાસોશ્વાસ" },
-            { en: "Ayushya", hi: "आयुष्य", gj: "આયુષ્ય" },
-            { en: "Rasnendriya", hi: "रसनेन्द्रिय", gj: "રસનેન્દ્રિય" },
-            { en: "Vachan Bal", hi: "वचन बल", gj: "વચન બળ" },
-            { en: "Ghranendriya", hi: "घ्राणेन्द्रिय", gj: "ઘ્રાણેન્દ્રિય" },
+            {
+              en: "Kaay Bal",
+              hi: "कायबल",
+              gj: "કાયબળ",
+            },
+            {
+              en: "Shwasoshwas",
+              hi: "श्वासोश्वास",
+              gj: "શ્વાસોશ્વાસ",
+            },
+            {
+              en: "Ayushya",
+              hi: "आयुष्य",
+              gj: "આયુષ્ય",
+            },
+            {
+              en: "Rasnendriya",
+              hi: "रसनेन्द्रिय",
+              gj: "રસનેન્દ્રિય",
+            },
+            {
+              en: "Vachan Bal",
+              hi: "वचनबल",
+              gj: "વચનબળ",
+            },
+            {
+              en: "Ghranendriya",
+              hi: "घ्राणेन्द्रिय",
+              gj: "ઘ્રાણેન્દ્રિય",
+            },
             {
               en: "Chakshurindriya",
               hi: "चक्षुरिन्द्रिय",
@@ -343,7 +493,11 @@ window.JEEV_TEXT = {
               hi: "श्रोत्रेन्द्रिय",
               gj: "શ્રોત્રેન્દ્રિય",
             },
-            { en: "Man Bal", hi: "मन बल", gj: "મન બળ" },
+            {
+              en: "Man Bal",
+              hi: "मन बल",
+              gj: "મન બળ",
+            },
           ],
         },
       ],
@@ -353,74 +507,74 @@ window.JEEV_TEXT = {
   paryapti: {
     text: [
       {
-        en: "Food (Aahar Paryapti) ",
-        hi: "आहार (आहार पर्याप्ति) ",
-        gj: "આહાર (આહાર પર્યાપ્તિ) ",
+        en: "Food (Aahar Paryapti) :",
+        hi: "आहार पर्याप्ति :",
+        gj: "આહાર પર્યાપ્તિ :",
       },
       {
-        en: "Food acquiring capability<br>jeev acquires food pudgal",
-        hi: "आहार ग्रहण करने की क्षमता<br>जीव आहार पुद्गल ग्रहण करता है",
-        gj: "આહાર ગ્રહણ કરવાની ક્ષમતા<br>જીવ આહાર પુદ્ગલ ગ્રહણ કરે છે",
+        en: "Food acquiring ability<br>Jeev acquires food pudgal",
+        hi: "भोजन ग्रहण करने की क्षमता<br>जीव अन्न पुद्गल ग्रहण करता है",
+        gj: "ભોજન ગ્રહણ કરવાની ક્ષમતા.<br>જીવ અન્ન પુદ્ગલને ગ્રહણ કરે છે.",
       },
       {
-        en: "Body (Sharir Paryapti) ",
-        hi: "शरीर (शरीर पर्याप्ति) ",
-        gj: "શરીર (શરીર પર્યાપ્તિ) ",
+        en: "Body (Sharir Paryapti) :",
+        hi: "शरीर पर्याप्ति :",
+        gj: "શરીર પર્યાપ્તિ :",
       },
       {
-        en: "Body acquiring capability Power through which the Jeev converts the food pudgal into body (blood, flesh, bones, etc)",
-        hi: "शरीर निर्माण की क्षमता — वह शक्ति जिससे जीव आहार पुद्गल को शरीर (रक्त, मांस, हड्डी आदि) में बदलता है",
-        gj: "શરીર નિર્માણની ક્ષમતા — જે શક્તિથી જીવ આહાર પુદ્ગલને શરીર (રક્ત, માંસ, હાડકાં વગેરે)માં ફેરવે છે",
+        en: "Body acquiring ability Power through which the Jeev converts the food pudgal into body (blood, flesh, bones, etc)",
+        hi: "शरीर ग्रहण करने की क्षमता जिस शक्ति से जीव अन्न पुद्गल को शरीर (रक्त, मांस, हड्डी आदि) में परिवर्तित करता है",
+        gj: "શરીર ગ્રહણ કરવાની ક્ષમતા. જે શક્તિથી જીવ અન્ન પુદ્ગલને શરીરમાં (રક્ત, માંસ, હાડકાં વગેરે)માં પરિવર્તિત કરે છે.",
       },
       {
-        en: "Senses (Indriya Paryapti)",
-        hi: "इन्द्रियाँ (इन्द्रिय पर्याप्ति)",
-        gj: "ઇન્દ્રિયો (ઇન્દ્રિય પર્યાપ્તિ)",
+        en: "Senses (Indriya Paryapti) :",
+        hi: "इन्द्रिय पर्याप्ति :",
+        gj: "ઇન્દ્રિય પર્યાપ્તિ :",
       },
       {
-        en: "Senses Acquiring Capability<br>Power through which the Jeev uses bodily matter/pudgal to create/acquire 5 senses",
-        hi: "इन्द्रिय निर्माण की क्षमता<br>वह शक्ति जिससे जीव शरीर के पुद्गलों से 5 इन्द्रियों की रचना/प्राप्ति करता है",
-        gj: "ઇન્દ્રિય નિર્માણની ક્ષમતા<br>જે શક્તિથી જીવ શરીરના પુદ્ગલોથી 5 ઇન્દ્રિયોની રચના/પ્રાપ્તિ કરે છે",
+        en: "Senses Acquiring ability<br>Power through which the Jeev uses bodily matter/pudgal to create/acquire five senses",
+        hi: "इन्द्रियाँ  ग्रहण करने की क्षमता<br>वह शक्ति, जिससे जीव देह के पदार्थ/पुद्गल का प्रयोग करके पाँचों इन्द्रियों का निर्माण करता है",
+        gj: "ઇન્દ્રિયોને ગ્રહણ કરવાની ક્ષમતા.<br>એવી શક્તિ, જેનાથી જીવ શરીરના પદાર્થ/પુદ્ગલનો ઉપયોગ કરીને પાંચે ઇન્દ્રિયોનું નિર્માણ કરે છે.",
       },
       {
         en: "Respiration<br>(Shwasoshwas Paryapti)",
-        hi: "श्वसन<br>(श्वासोश्वास पर्याप्ति)",
-        gj: "શ્વસન<br>(શ્વાસોશ્વાસ પર્યાપ્તિ)",
+        hi: "श्वासोश्वास पर्याप्ति :",
+        gj: "શ્વાસોશ્વાસ પર્યાપ્તિ :",
       },
       {
-        en: "Power through which the Jeev acquires the respiration related matter (pudgal), performs respiration &amp; discards the pudgal. Respiration can be performed through lungs as well as through body Ex. : Plants",
-        hi: "वह शक्ति जिससे जीव श्वसन से संबंधित पुद्गल ग्रहण करता है, श्वसन करता है और पुद्गल को छोड़ देता है। श्वसन फेफड़ों से भी हो सकता है और शरीर से भी, उदा. : पौधे",
-        gj: "જે શક્તિથી જીવ શ્વસન સંબંધી પુદ્ગલ ગ્રહણ કરે છે, શ્વસન કરે છે અને પુદ્ગલને છોડી દે છે. શ્વસન ફેફસાં દ્વારા પણ થઈ શકે છે અને શરીર દ્વારા પણ, દા.ત. : છોડ",
+        en: "Power through which the Jeev acquires the respiration related matter (pudgal), performs respiration & discards the pudgal. Respiration can be performed through lungs as well as through body Ex. : Plants",
+        hi: "ऐसी शक्ति, जिससे जीव श्वसन संबंधी पुद्गल को ग्रहण करता है, श्वसन करता है और पुद्गल को त्याग देता है। श्वसन फेफड़ों के साथ-साथ शरीर के माध्यम से भी किया जा सकता है। उदाहरण : पौधे",
+        gj: "એવી શક્તિ, જેનાથી જીવ શ્વસન સંબંધિત પુદ્ગલને ગ્રહણ કરે છે, શ્વસન કરે છે અને પુદ્ગલનો ત્યાગ કરે છે. શ્વસન ફેફસાં દ્વારા તેમજ શરીર દ્વારા કરી શકાય છે. ઉદાહરણ : છોડ.",
       },
       {
-        en: "Speech (Bhasha Paryapti)",
-        hi: "वाणी (भाषा पर्याप्ति)",
-        gj: "વાણી (ભાષા પર્યાપ્તિ)",
+        en: "Speech (Bhasha Paryapti):",
+        hi: "भाषा पर्याप्ति :",
+        gj: "ભાષા પર્યાપ્તિ :",
       },
       {
         en: "Power through which the Jeev acquires speech related matter (Pudgal), converts into speech and discards the Pudgal",
-        hi: "वह शक्ति जिससे जीव वाणी से संबंधित पुद्गल ग्रहण करता है, उन्हें वाणी में बदलता है और पुद्गल को छोड़ देता है",
-        gj: "જે શક્તિથી જીવ વાણી સંબંધી પુદ્ગલ ગ્રહણ કરે છે, તેને વાણીમાં ફેરવે છે અને પુદ્ગલને છોડી દે છે",
+        hi: "जिस शक्ति से जीव वाणी संबंधी पदार्थ (पुद्गल) ग्रहण करता है और उसे वाणी में परिवर्तित करके पुद्गल को त्याग देता है",
+        gj: "જે શક્તિ દ્વારા જીવ વાણી સંબંધિત દ્રવ્ય (પુદ્ગલ) ગ્રહણ કરે છે, તેને વાણીમાં પરિવર્તિત કરે છે અને તે પુદ્ગલનો ત્યાગ કરે છે.",
       },
       {
-        en: "Mind (Mann Paryapti)",
-        hi: "मन (मन पर्याप्ति)",
-        gj: "મન (મન પર્યાપ્તિ)",
+        en: "Mind (Mann Paryapti):",
+        hi: "मन पर्याप्ति :",
+        gj: "મન પર્યાપ્તિ :",
       },
       {
-        en: "Power through which Jeev acquires mind related matter, converts into thoughts &amp; discards the pudgal",
-        hi: "वह शक्ति जिससे जीव मन से संबंधित पुद्गल ग्रहण करता है, उन्हें विचारों में बदलता है और पुद्गल को छोड़ देता है",
-        gj: "જે શક્તિથી જીવ મન સંબંધી પુદ્ગલ ગ્રહણ કરે છે, તેને વિચારોમાં ફેરવે છે અને પુદ્ગલને છોડી દે છે",
+        en: "Power through which Jeev acquires mind related matter, converts into thoughts & discards the pudgal",
+        hi: "जिस शक्ति से जीव मन संबंधी पदार्थ (पुद्गल) ग्रहण करता है, उसे विचारों में परिवर्तित करके पुद्गल को त्याग देता है",
+        gj: "જે શક્તિ દ્વારા જીવ મન સંબંધિત દ્રવ્ય (પુદ્ગલ) ગ્રહણ કરે છે, તેને વિચારોમાં પરિવર્તિત કરે છે અને પુદ્ગલનો ત્યાગ કરે છે.",
       },
       {
-        en: "Every Jeev completes at least first 3 Paryapti",
-        hi: "प्रत्येक जीव कम से कम पहली 3 पर्याप्तियाँ पूर्ण करता है",
-        gj: "દરેક જીવ ઓછામાં ઓછી પ્રથમ 3 પર્યાપ્તિઓ પૂર્ણ કરે છે",
+        en: "Every Jeev completes at least first three Paryapti",
+        hi: "प्रत्येक जीव कम से कम प्रथम तीन पर्याप्ति  पर्याप्तियाँ पूर्ण करता है",
+        gj: "પ્રત્યેક જીવ ઓછામાં ઓછી પ્રથમ ત્રણ પર્યાપ્તિઓ પૂર્ણ કરે છે",
       },
       {
         en: "Jeev completes all its allotted Paryapti in less than 48 mins max",
-        hi: "जीव अपनी सभी निर्धारित पर्याप्तियाँ अधिकतम 48 मिनट से कम समय में पूर्ण करता है",
-        gj: "જીવ પોતાની બધી નિર્ધારિત પર્યાપ્તિઓ વધુમાં વધુ 48 મિનિટથી ઓછા સમયમાં પૂર્ણ કરે છે",
+        hi: "जीव अधिकतम ४८ मिनट से भी कम समय में अपनी सभी निर्धारित पर्याप्तियाँ पूरी करता है",
+        gj: "જીવ તેની તમામ ફાળવેલ પર્યાપ્તિઓ મહત્તમ ૪૮ મિનિટથી ઓછા સમયમાં પૂર્ણ કરે છે.",
       },
       {
         en: "Jeev",
@@ -449,43 +603,43 @@ window.JEEV_TEXT = {
       },
       {
         en: "Senses",
-        hi: "इन्द्रियाँ",
-        gj: "ઇન્દ્રિયો",
+        hi: "इन्द्रिय",
+        gj: "ઇન્દ્રિય",
       },
       {
         en: "Respiration",
-        hi: "श्वसन",
-        gj: "શ્વસન",
+        hi: "श्वासोश्वास",
+        gj: "શ્વાસોશ્વાસ",
       },
       {
-        en: "Beinderiya",
+        en: "Beindriya",
         hi: "बेइन्द्रिय",
-        gj: "બેઇન્દ્રિય",
+        gj: "બેઇન્દ્રીય",
       },
       {
         en: "Teindriya",
         hi: "तेइन्द्रिय",
-        gj: "તેઇન્દ્રિય",
+        gj: "તેઇન્દ્રીય",
       },
       {
         en: "Chaurindriya",
-        hi: "चौरिन्द्रिय",
-        gj: "ચૌરિન્દ્રિય",
+        hi: "चउरिन्द्रिय",
+        gj: "ચઉરિન્દ્રિય",
       },
       {
         en: "Asangni<br>Panchendriya",
         hi: "असंज्ञी<br>पंचेन्द्रिय",
-        gj: "અસંજ્ઞી<br>પંચેન્દ્રિય",
+        gj: "અસંજ્ઞી<br>પંચેન્દ્રીય",
       },
       {
         en: "Speech",
-        hi: "वाणी",
-        gj: "વાણી",
+        hi: "भाषा",
+        gj: "ભાષા",
       },
       {
         en: "Sangni<br>Panchendriya",
         hi: "संज्ञी<br>पंचेन्द्रिय",
-        gj: "સંજ્ઞી<br>પંચેન્દ્રિય",
+        gj: "સંજ્ઞી<br>પંચેન્દ્રીય",
       },
       {
         en: "Mind",
@@ -494,13 +648,13 @@ window.JEEV_TEXT = {
       },
       {
         en: "Paryapti and Jeev",
-        hi: "पर्याप्ति और जीव",
-        gj: "પર્યાપ્તિ અને જીવ",
+        hi: "पर्याप्ति और जीव ",
+        gj: "પર્યાપ્તિ અને જીવ ",
       },
       {
-        en: "All living beings can be segregated into two division: Paryapta and Aparyapta",
-        hi: "सभी जीवों को दो भागों में बाँटा जा सकता है: पर्याप्त और अपर्याप्त",
-        gj: "બધા જીવોને બે ભાગમાં વહેંચી શકાય છે: પર્યાપ્ત અને અપર્યાપ્ત",
+        en: "All living beings can be divided into two categories : Paryapta and Aparyapta.",
+        hi: "सभी जीवों को दो वर्गों में विभाजित किया जा सकता है : पर्याप्त और अपर्याप्त",
+        gj: "તમામ જીવોને બે વિભાગોમાં વિભાજિત કરી શકાય છે : પર્યાપ્ત અને અપર્યાપ્ત.",
       },
       {
         en: "Paryapta",
@@ -513,29 +667,29 @@ window.JEEV_TEXT = {
         gj: "અપર્યાપ્ત",
       },
       {
-        en: "3. Paryapti/Capability",
-        hi: "3. पर्याप्ति/क्षमता",
-        gj: "3. પર્યાપ્તિ/ક્ષમતા",
+        en: "Paryapti",
+        hi: "पर्याप्ति",
+        gj: "પર્યાપ્તિ",
       },
       {
-        en: "6 Types of Paryapti",
-        hi: "पर्याप्ति के 6 प्रकार",
-        gj: "પર્યાપ્તિના 6 પ્રકાર",
+        en: "6 Types of Paryapti ",
+        hi: "पर्याप्ति के ६ प्रकार ",
+        gj: "પર્યાપ્તિના ૬ પ્રકાર ",
       },
       {
-        en: "aryapti means a special capability through which a Jeev consumes/acquires matter",
-        hi: "पर्याप्ति एक विशेष क्षमता है जिससे जीव पुद्गल को ग्रहण/प्राप्त करता है",
-        gj: "પર્યાપ્તિ એક વિશેષ ક્ષમતા છે જેનાથી જીવ પુદ્ગલને ગ્રહણ/પ્રાપ્ત કરે છે",
+        en: "Paryapti means a special ability through which a Jeev consumes/acquires matter (Pudgal) in the form of food and converts it into different kinds of energy",
+        hi: "पर्याप्ति का अर्थ है एक विशेष क्षमता, जिसके माध्यम से एक जीव पुद्गल को भोजन के रूप में ग्रहण करता है और उसे विभिन्न प्रकार की ऊर्जा में परिवर्तित करता है।",
+        gj: "પર્યાપ્તિ એટલે એક વિશેષ ક્ષમતા, જેના દ્વારા જીવ પુદ્દગલને ખોરાકના રૂપમાં ગ્રહણ કરે છે અને તેને વિવિધ પ્રકારની ઊર્જામાં રૂપાંતરિત કરે છે.",
       },
       {
-        en: "Characteristics",
-        hi: "लक्षण",
-        gj: "લક્ષણો",
+        en: "Characteristics ",
+        hi: "विशेषताएँ ",
+        gj: "વિશિષ્ટતાઓ ",
       },
       {
         en: "Paryapta and Aparyapta",
-        hi: "पर्याप्त और अपर्याप्त",
-        gj: "પર્યાપ્ત અને અપર્યાપ્ત",
+        hi: "पर्याप्त और अपर्याप्त ",
+        gj: "પર્યાપ્ત અને અપર્યાપ્ત ",
       },
       {
         en: "Paryapta Jeev",
@@ -549,48 +703,48 @@ window.JEEV_TEXT = {
       },
       {
         en: "Paryapta Jeev: Jeev who completes its corresponding Paryapti before dying (Ex. - Plant that completes its allotted 4 Paryapti)",
-        hi: "पर्याप्त जीव: वह जीव जो मृत्यु से पहले अपनी संबंधित पर्याप्तियाँ पूर्ण कर लेता है (उदा. - वह पौधा जो अपनी निर्धारित 4 पर्याप्तियाँ पूर्ण करता है)",
-        gj: "પર્યાપ્ત જીવ: જે જીવ મૃત્યુ પહેલાં પોતાની સંબંધિત પર્યાપ્તિઓ પૂર્ણ કરી લે છે (દા.ત. - તે છોડ જે પોતાની નિર્ધારિત 4 પર્યાપ્તિઓ પૂર્ણ કરે છે)",
+        hi: "पर्याप्त जीव : वह जीव, जो मरने से पहले अपनी संबंधित पर्याप्ति पूरी करता है। (उदाहरण : वह पौधा जो अपनी निर्धारित ४ पर्याप्तियाँ पूरी करता है।)",
+        gj: "પર્યાપ્ત જીવ : જે જીવ મૃત્યુ પામતાં પહેલાં પોતાની સંબંધિત પર્યાપ્તિ પૂર્ણ કરે છે. (ઉદા. : જે છોડ પોતાની ફાળવેલ ૪ પર્યાપ્તિઓ પૂર્ણ કરે છે.)",
       },
       {
         en: "Aparyapta Jeev : Jeev who dies before completing corresponding Paryapti (Ex. - A Teindriya that completes only 4 out of his 5 Paryaptis and dies)",
-        hi: "अपर्याप्त जीव : वह जीव जो अपनी संबंधित पर्याप्तियाँ पूर्ण करने से पहले ही मर जाता है (उदा. - एक तेइन्द्रिय जो अपनी 5 में से केवल 4 पर्याप्तियाँ पूर्ण करके मर जाता है)",
-        gj: "અપર્યાપ્ત જીવ : જે જીવ પોતાની સંબંધિત પર્યાપ્તિઓ પૂર્ણ કરતાં પહેલાં જ મૃત્યુ પામે છે (દા.ત. - એક તેઇન્દ્રિય જે પોતાની 5 માંથી ફક્ત 4 પર્યાપ્તિઓ પૂર્ણ કરીને મૃત્યુ પામે છે)",
+        hi: "अपर्याप्त जीव : वह जीव, जो अपनी संबंधित पर्याप्ति पूरी करने से पहले मर जाता है। (उदाहरण : एक तेइन्द्रिय जो अपनी ५ पर्याप्तियों में से केवल ४ पर्याप्तियाँ पूरी करता है और मर जाता है।)",
+        gj: "અપર્યાપ્ત જીવ : જે જીવ અનુરૂપ પર્યાપ્તિ પૂર્ણ કરતાં પહેલાં મૃત્યુ પામે છે. (ઉદા. : એક તેઇન્દ્રિય કે જે તેની ૫ પર્યાપ્તિઓમાંથી માત્ર ૪ પર્યાપ્તિઓ પૂર્ણ કરે છે અને મૃત્યુ પામે છે.)",
       },
       {
-        en: "Types of Paryapti",
-        hi: "पर्याप्ति के प्रकार",
-        gj: "પર્યાપ્તિના પ્રકાર",
+        en: "6 Types of Paryapti ",
+        hi: "पर्याप्ति के ६ प्रकार ",
+        gj: "પર્યાપ્તિના ૬ પ્રકાર ",
       },
       {
         en: "1. Food (Aahar Paryapti)",
-        hi: "1. आहार (आहार पर्याप्ति)",
-        gj: "1. આહાર (આહાર પર્યાપ્તિ)",
+        hi: "1. आहार पर्याप्ति",
+        gj: "1. આહાર પર્યાપ્તિ",
       },
       {
         en: "2. Body (Sharir Paryapti)",
-        hi: "2. शरीर (शरीर पर्याप्ति)",
-        gj: "2. શરીર (શરીર પર્યાપ્તિ)",
+        hi: "2. शरीर पर्याप्ति",
+        gj: "2. શરીર પર્યાપ્તિ",
       },
       {
         en: "3. Senses (Indriya Paryapti)",
-        hi: "3. इन्द्रियाँ (इन्द्रिय पर्याप्ति)",
-        gj: "3. ઇન્દ્રિયો (ઇન્દ્રિય પર્યાપ્તિ)",
+        hi: "3. इन्द्रिय पर्याप्ति",
+        gj: "3. ઇન્દ્રિય પર્યાપ્તિ",
       },
       {
         en: "4. Respiration (Shwasoshwas Paryapti)",
-        hi: "4. श्वसन (श्वासोश्वास पर्याप्ति)",
-        gj: "4. શ્વસન (શ્વાસોશ્વાસ પર્યાપ્તિ)",
+        hi: "4. श्वासोश्वास पर्याप्ति",
+        gj: "4. શ્વાસોશ્વાસ પર્યાપ્તિ",
       },
       {
         en: "5. Speech (Bhasha Paryapti)",
-        hi: "5. वाणी (भाषा पर्याप्ति)",
-        gj: "5. વાણી (ભાષા પર્યાપ્તિ)",
+        hi: "5. भाषा पर्याप्ति",
+        gj: "5. ભાષા પર્યાપ્તિ",
       },
       {
         en: "6. Mind (Mann Paryapti)",
-        hi: "6. मन (मन पर्याप्ति)",
-        gj: "6. મન (મન પર્યાપ્તિ)",
+        hi: "6. मन पर्याप्ति",
+        gj: "6. મન પર્યાપ્તિ",
       },
     ],
 
@@ -601,17 +755,49 @@ window.JEEV_TEXT = {
           hi: "जीव के<br>प्रकार",
           gj: "જીવના<br>પ્રકાર",
         },
-        { en: "Food", hi: "आहार", gj: "આહાર" },
-        { en: "Body", hi: "शरीर", gj: "શરીર" },
-        { en: "Senses", hi: "इन्द्रियाँ", gj: "ઇન્દ્રિયો" },
-        { en: "Respiration", hi: "श्वसन", gj: "શ્વસન" },
-        { en: "Speech", hi: "वाणी", gj: "વાણી" },
-        { en: "Mind", hi: "मन", gj: "મન" },
-        { en: "Total", hi: "कुल", gj: "કુલ" },
+        {
+          en: "Food",
+          hi: "आहार",
+          gj: "આહાર",
+        },
+        {
+          en: "Body",
+          hi: "शरीर",
+          gj: "શરીર",
+        },
+        {
+          en: "Senses",
+          hi: "इन्द्रिय",
+          gj: "ઇન્દ્રિય",
+        },
+        {
+          en: "Respiration",
+          hi: "श्वासोश्वास",
+          gj: "શ્વાસોશ્વાસ",
+        },
+        {
+          en: "Speech",
+          hi: "भाषा",
+          gj: "ભાષા",
+        },
+        {
+          en: "Mind",
+          hi: "मन",
+          gj: "મન",
+        },
+        {
+          en: "Total",
+          hi: "कुल",
+          gj: "કુલ",
+        },
       ],
       rows: [
         [
-          { en: "Ekendriya", hi: "एकेन्द्रिय", gj: "એકેન્દ્રિય" },
+          {
+            en: "Ekendriya",
+            hi: "एकेन्द्रिय",
+            gj: "એકેન્દ્રિય",
+          },
           true,
           true,
           true,
@@ -621,17 +807,25 @@ window.JEEV_TEXT = {
           4,
         ],
         [
-          { en: "Beindriya", hi: "बेइन्द्रिय", gj: "બેઇન્દ્રિય" },
+          {
+            en: "Beindriya",
+            hi: "बेइन्द्रिय",
+            gj: "બેઇન્દ્રીય",
+          },
           true,
           true,
           true,
           true,
           false,
           false,
-          4,
+          5,
         ],
         [
-          { en: "Teindriya", hi: "तेइन्द्रिय", gj: "તેઇન્દ્રિય" },
+          {
+            en: "Teindriya",
+            hi: "तेइन्द्रिय",
+            gj: "તેઇન્દ્રીય",
+          },
           true,
           true,
           true,
@@ -641,7 +835,11 @@ window.JEEV_TEXT = {
           5,
         ],
         [
-          { en: "Chaurindriya", hi: "चौरिन्द्रिय", gj: "ચૌરિન્દ્રિય" },
+          {
+            en: "Chaurindriya",
+            hi: "चउरिन्द्रिय",
+            gj: "ચઉરિન્દ્રિય",
+          },
           true,
           true,
           true,
@@ -654,7 +852,7 @@ window.JEEV_TEXT = {
           {
             en: "Asangni<br>Panchendriya",
             hi: "असंज्ञी<br>पंचेन्द्रिय",
-            gj: "અસંજ્ઞી<br>પંચેન્દ્રિય",
+            gj: "અસંજ્ઞી<br>પંચેન્દ્રીય",
           },
           true,
           true,
@@ -668,7 +866,7 @@ window.JEEV_TEXT = {
           {
             en: "Sangni<br>Panchendriya",
             hi: "संज्ञी<br>पंचेन्द्रिय",
-            gj: "સંજ્ઞી<br>પંચેન્દ્રિય",
+            gj: "સંજ્ઞી<br>પંચેન્દ્રીય",
           },
           true,
           true,
@@ -686,36 +884,36 @@ window.JEEV_TEXT = {
     text: [
       {
         en: "All Ekendriya Jeevs are of 2 types - Sukshma and Badar",
-        hi: "सभी एकेन्द्रिय जीव दो प्रकार के होते हैं - सूक्ष्म और बादर",
-        gj: "બધા એકેન્દ્રિય જીવો બે પ્રકારના હોય છે - સૂક્ષ્મ અને બાદર",
+        hi: "सभी एकेन्द्रिय जीव २ प्रकार के होते हैं - सूक्ष्म और बादर",
+        gj: "બધા એકેન્દ્રિય જીવોના 2 પ્રકાર છે : સૂક્ષ્મ અને બાદર.",
       },
       {
-        en: "Sukshma : Jeevs that are not visible  even if countless bodies are combined together are called as Sukshma",
-        hi: "सूक्ष्म : वे जीव जो असंख्य शरीर एक साथ मिल जाने पर भी दिखाई नहीं देते, सूक्ष्म कहलाते हैं",
-        gj: "સૂક્ષ્મ : જે જીવો અસંખ્ય શરીરો ભેગા થવા છતાં દેખાતા નથી, તેમને સૂક્ષ્મ કહેવાય છે",
+        en: "Sukshma : Jeevs that are not visible even when they are countless are called Sukshma Jeevs.",
+        hi: "सूक्ष्म : ऐसे जीव, जो असंख्य होने के बावजूद भी दिखाई नहीं देते, सूक्ष्म जीव कहलाते हैं।",
+        gj: "સૂક્ષ્મ : એવા જીવો, જે અસંખ્ય હોવા છતાં પણ દેખાતા નથી, તેમને સૂક્ષ્મ જીવો કહેવામાં આવે છે.",
       },
       {
-        en: "These Jeevs are present everywhere in 14 Rajlok",
-        hi: "ये जीव 14 राजलोक में सर्वत्र विद्यमान हैं",
-        gj: "આ જીવો 14 રાજલોકમાં સર્વત્ર હાજર છે",
+        en: "These Jeevs are present everywhere in the 14 Rajlok",
+        hi: "ये जीव 14 राजलोक में सर्वत्र विद्यमान होते हैं।",
+        gj: "આ જીવો 14 રાજલોકમાં દરેક સ્થળે હોય છે.",
       },
       {
         en: "We cannot see or harm these Jeevs",
-        hi: "हम इन जीवों को न देख सकते हैं, न ही इन्हें हानि पहुँचा सकते हैं",
-        gj: "આપણે આ જીવોને જોઈ શકતા નથી કે તેમને નુકસાન પહોંચાડી શકતા નથી",
+        hi: "हम इन जीवों को न तो देख सकते हैं, न ही कोई नुकसान पहुँचा सकते हैं।",
+        gj: "આપણે આ જીવોને ન તો જોઈ શકીએ અને ન તો નુકશાન પહોંચાડી શકીએ છીએ.",
       },
       {
-        en: "Badar :Jeevs that can be seen or felt either individually or when combined with other uncountable Jeevs<br>Ex: Pruthvikaay, etc",
-        hi: "बादर : वे जीव जो अकेले या अन्य असंख्य जीवों के साथ मिलकर देखे या अनुभव किए जा सकते हैं<br>उदा: पृथ्वीकाय आदि",
-        gj: "બાદર : જે જીવો એકલા અથવા અન્ય અસંખ્ય જીવો સાથે મળીને જોઈ કે અનુભવી શકાય છે<br>દા.ત.: પૃથ્વીકાય વગેરે",
+        en: "Badar : When 1, 2 countable or countless Jeevs are joined together and can be seen or felt through the body, such Jeevs are called Badar.<br>Example : Pruthvikaay, etc.",
+        hi: "बादर : जब 1, 2 गिने जाने योग्य या असंख्य जीव एक साथ जुड़े होते हैं, जिन्हें शरीर के माध्यम से देखा या महसूस किया जा सकता है, तो ऐसे जीवों को बादर कहा जाता है<br>उदाहरण : पृथ्वीकाय, इत्यादि",
+        gj: "બાદર : જ્યારે 1, 2 ગણી શકાય તેવા અથવા અસંખ્ય જીવો એકસાથે જોડાયેલા હોય અને તેમને શરીર દ્વારા જોઈ કે અનુભવી શકાય, ત્યારે આવા જીવોને બાદર કહેવામાં આવે છે.<br>ઉદાહરણ : પૃથ્વીકાય, વગેરે.",
       },
       {
-        en: "All Jeev are of 2 types Paryapta and Aparyapta",
-        hi: "सभी जीव दो प्रकार के होते हैं: पर्याप्त और अपर्याप्त",
-        gj: "બધા જીવો બે પ્રકારના હોય છે: પર્યાપ્ત અને અપર્યાપ્ત",
+        en: "All Jeev are of 2 types - Paryapta and Aparyapta",
+        hi: "सभी जीव 2 प्रकार के होते हैं - पर्याप्त और अपर्याप्त",
+        gj: "બધા જીવો 2 પ્રકારના હોય છે - પર્યાપ્ત અને અપર્યાપ્ત",
       },
       {
-        en: "Summary",
+        en: "Summary:",
         hi: "सारांश",
         gj: "સારાંશ",
       },
@@ -740,68 +938,68 @@ window.JEEV_TEXT = {
         gj: "પર્યાપ્ત અને<br>અપર્યાપ્ત",
       },
       {
-        en: "1.Ekendriya<br>Pruthvikaay, Apkaay,Teukaay, Vaukaay, Vanaspatikaay",
-        hi: "1.एकेन्द्रिय<br>पृथ्वीकाय, अपकाय, तेउकाय, वायुकाय, वनस्पतिकाय",
-        gj: "1.એકેન્દ્રિય<br>પૃથ્વીકાય, અપકાય, તેઉકાય, વાયુકાય, વનસ્પતિકાય",
+        en: "1. Ekendriya<br>Pruthvikaay, Apkaay,Teukaay, Vaukaay, Vanaspatikaay",
+        hi: "1. एकेन्द्रिय<br>पृथ्वीकाय, अप्काय, तेउकाय, वायुकाय, वनस्पतिकाय",
+        gj: "1. એકેન્દ્રિય<br>પૃથ્વીકાય, અપ્કાય, તેઉકાય, વાઉકાય, વનસ્પતિકાય",
       },
       {
-        en: "2.Beindriya<br>Earthworm, shells, oyster, worms etc",
-        hi: "2.बेइन्द्रिय<br>केंचुआ, शंख, सीप, कृमि आदि",
-        gj: "2.બેઇન્દ્રિય<br>અળસિયું, શંખ, છીપ, કૃમિ વગેરે",
+        en: "2. Beindriya<br>Earthworms, shells, oysters, worms, etc.",
+        hi: "2. बेइन्द्रिय<br>केंचुएं, शंख, सीप, कीड़े इत्यादि",
+        gj: "2. બેઈન્દ્રિય<br>અળસિયા, શંખ, છીપ, કૃમિ વગેરે.",
       },
       {
-        en: "3.Teindriya<br>Ants, insects that grow in wood, grains, cow dung, etc.",
-        hi: "3.तेइन्द्रिय<br>चींटी, लकड़ी, अनाज, गोबर आदि में उत्पन्न होने वाले कीड़े",
-        gj: "3.તેઇન્દ્રિય<br>કીડી, લાકડા, અનાજ, છાણ વગેરેમાં ઉત્પન્ન થતા જીવડાં",
+        en: "3. Teindriya<br>Ants,  insects that grow in wood, grains, cow dung, etc.",
+        hi: "3. तेइन्द्रिय<br>चींटियां, कीड़े जो लकड़ी, अन्न, गाय का गोबर इत्यादि में पैदा होते हैं",
+        gj: "3. તેઇન્દ્રિય<br>કીડી, જંતુઓ જે લાકડા, અન્ન, ગાયના છાણ વગેરેમાં ઉત્પન્ન થાય છે.",
       },
       {
-        en: "4.Chaurindriya<br>Fly, Mosquito, Bee, Cockroach, Scorpion",
-        hi: "4.चौरिन्द्रिय<br>मक्खी, मच्छर, मधुमक्खी, तिलचट्टा, बिच्छू",
-        gj: "4.ચૌરિન્દ્રિય<br>માખી, મચ્છર, મધમાખી, વંદો, વીંછી",
+        en: "4. Chaurindriya<br>Fly, Mosquito, Bee, Cockroach, Scorpion",
+        hi: "4. चउरिन्द्रिय<br>मक्खी, मच्छर, मधुमक्खी, तिलचट्टा, बिच्छू",
+        gj: "4. ચઉરિન્દ્રિય<br>માખી, મચ્છર, મધમાખી, વાંદો, વીંછી વગેરે",
       },
       {
-        en: "5.Panchendriya<br>Naraki, Tiryanch (Animals, Birds), Manushya, Dev",
-        hi: "5.पंचेन्द्रिय<br>नारकी, तिर्यंच (पशु, पक्षी), मनुष्य, देव",
-        gj: "5.પંચેન્દ્રિય<br>નારકી, તિર્યંચ (પ્રાણીઓ, પક્ષીઓ), મનુષ્ય, દેવ",
+        en: "5. Panchendriya<br>Naraki, Tiryanch (Animals, Birds), Manushya, Dev",
+        hi: "5. पंचेन्द्रिय<br>नारकी, तिर्यंच  (पशु, पक्षी), मनुष्य, देव",
+        gj: "5. પંચેન્દ્રિય<br>નારકી, તિર્યંચ (પશુ, પક્ષી), મનુષ્ય, દેવ",
       },
       {
-        en: "1.Sangni (sentient): Jeevs whose minds are developed",
-        hi: "1.संज्ञी (समनस्क): वे जीव जिनका मन विकसित है",
-        gj: "1.સંજ્ઞી (સમનસ્ક): જે જીવોનું મન વિકસિત છે",
+        en: "1. Sangni (Sentient) : Jeevs that have a mind are called Sangni Jeevs.",
+        hi: "1. संज्ञी : जिन जीवों का मन होता है, उन्हें संज्ञी जीव कहते हैं।",
+        gj: "1. સંજ્ઞી : જે જીવોને મન હોય છે, તેમને સંજ્ઞી જીવો કહેવામાં આવે છે.",
       },
       {
-        en: "2.Asangni (non - Sentient): Jeevs whose minds are not developed.",
-        hi: "2.असंज्ञी (अमनस्क): वे जीव जिनका मन विकसित नहीं है।",
-        gj: "2.અસંજ્ઞી (અમનસ્ક): જે જીવોનું મન વિકસિત નથી.",
-      },
-      {
-        en: "4. Types of Jeev",
-        hi: "4. जीव के प्रकार",
-        gj: "4. જીવના પ્રકાર",
-      },
-      {
-        en: "Sansari Jeev are further classified into 5 types",
-        hi: "संसारी जीव आगे 5 प्रकार के होते हैं",
-        gj: "સંસારી જીવો આગળ 5 પ્રકારના હોય છે",
-      },
-      {
-        en: "Sukshma and Badar",
-        hi: "सूक्ष्म और बादर",
-        gj: "સૂક્ષ્મ અને બાદર",
-      },
-      {
-        en: "Panchendriyas are of two types Sangni and Asangni",
-        hi: "पंचेन्द्रिय जीव दो प्रकार के होते हैं: संज्ञी और असंज्ञी",
-        gj: "પંચેન્દ્રિય જીવો બે પ્રકારના હોય છે: સંજ્ઞી અને અસંજ્ઞી",
-      },
-      {
-        en: "Paryapta and Aparyapta",
-        hi: "पर्याप्त और अपर्याप्त",
-        gj: "પર્યાપ્ત અને અપર્યાપ્ત",
+        en: "2. Asangni (Non-Sentient) : Jeevs that do not have a mind are called Asangni Jeevs.",
+        hi: "2. असंज्ञी : जिन जीवों का मन नहीं होता है, उन्हें असंज्ञी जीव कहते हैं।",
+        gj: "2. અસંજ્ઞી : જે જીવોને મન નથી હોતું, તેમને અસંજ્ઞી જીવો કહેવામાં આવે છે.",
       },
       {
         en: "Types of Jeev",
         hi: "जीव के प्रकार",
+        gj: "જીવના પ્રકાર",
+      },
+      {
+        en: "Sansari Jeev are further classified into the following 5 types",
+        hi: "संसारी जीव को निम्नलिखित 5 प्रकारों में विभाजित किया जाता है ",
+        gj: "સંસારી જીવને નીચે મુજબ 5 પ્રકારમાં વિભાજિત કરવામાં આવે છે",
+      },
+      {
+        en: "Sukshma and Badar:",
+        hi: "सूक्ष्म और बादर :",
+        gj: "સૂક્ષ્મ અને બાદર",
+      },
+      {
+        en: "Panchendriya Jeevs are of two types - Sangni and Asangni.",
+        hi: "पंचेन्द्रिय जीवों के दो प्रकार होते हैं -  संज्ञी और असंज्ञी",
+        gj: "પંચેન્દ્રિય જીવોના 2 પ્રકાર છે - સંજ્ઞી અને અસંજ્ઞી.",
+      },
+      {
+        en: "Paryapta and Aparyapta:",
+        hi: "पर्याप्त और अपर्याप्त:",
+        gj: "પર્યાપ્ત અને અપર્યાપ્ત:",
+      },
+      {
+        en: "Types of Jeev",
+        hi: "जीव के प्रकार :",
         gj: "જીવના પ્રકાર",
       },
       {
@@ -818,53 +1016,128 @@ window.JEEV_TEXT = {
 
     table: {
       headers: [
-        { en: "Jeev", hi: "जीव", gj: "જીવ" },
-        { en: "Types", hi: "प्रकार", gj: "પ્રકાર" },
-        { en: "Types Name", hi: "प्रकारों के नाम", gj: "પ્રકારોનાં નામ" },
-        { en: "Praan", hi: "प्राण", gj: "પ્રાણ" },
-        { en: "Paryapti", hi: "पर्याप्ति", gj: "પર્યાપ્તિ" },
+        {
+          en: "Jeev",
+          hi: "जीव",
+          gj: "જીવ",
+        },
+        {
+          en: "Types",
+          hi: "प्रकार",
+          gj: "પ્રકાર",
+        },
+        {
+          en: "Types Name",
+          hi: "प्रकारों के नाम",
+          gj: "પ્રકારોનાં નામ",
+        },
+        {
+          en: "Praan",
+          hi: "प्राण",
+          gj: "પ્રાણ",
+        },
+        {
+          en: "Paryapti",
+          hi: "पर्याप्ति",
+          gj: "પર્યાપ્તિ",
+        },
       ],
       rows: [
         [
-          { en: "Ekendriya", hi: "एकेन्द्रिय", gj: "એકેન્દ્રિય" },
+          {
+            en: "Ekendriya",
+            hi: "एकेन्द्रिय",
+            gj: "એકેન્દ્રિય",
+          },
           2,
-          { en: "Sukshma + Badar", hi: "सूक्ष्म + बादर", gj: "સૂક્ષ્મ + બાદર" },
+          {
+            en: "Sukshma + Badar",
+            hi: "सूक्ष्म + बादर",
+            gj: "સૂક્ષ્મ + બાદર",
+          },
           4,
           4,
         ],
         [
-          { en: "Beinderiya", hi: "बेइन्द्रिय", gj: "બેઇન્દ્રિય" },
+          {
+            en: "Beindriya",
+            hi: "बेइन्द्रिय",
+            gj: "બેઈન્દ્રિય",
+          },
           1,
-          { en: "Badar", hi: "बादर", gj: "બાદર" },
+          {
+            en: "Badar",
+            hi: "बादर",
+            gj: "બાદર",
+          },
           6,
           5,
         ],
         [
-          { en: "Teindriya", hi: "तेइन्द्रिय", gj: "તેઇન્દ્રિય" },
+          {
+            en: "Teindriya",
+            hi: "तेइन्द्रिय",
+            gj: "તેઈન્દ્રિય",
+          },
           1,
-          { en: "Badar", hi: "बादर", gj: "બાદર" },
+          {
+            en: "Badar",
+            hi: "बादर",
+            gj: "બાદર",
+          },
           7,
           5,
         ],
         [
-          { en: "Chaurindriya", hi: "चौरिन्द्रिय", gj: "ચૌરિન્દ્રિય" },
+          {
+            en: "Chaurindriya",
+            hi: "चउरिन्द्रिय",
+            gj: "ચઉરિન્દ્રિય",
+          },
           1,
-          { en: "Badar", hi: "बादर", gj: "બાદર" },
+          {
+            en: "Badar",
+            hi: "बादर",
+            gj: "બાદર",
+          },
           8,
           5,
         ],
         [
-          { en: "Panchendriya", hi: "पंचेन्द्रिय", gj: "પંચેન્દ્રિય" },
+          {
+            en: "Panchendriya",
+            hi: "पंचेन्द्रिय",
+            gj: "પંચેન્દ્રિય",
+          },
           2,
-          { en: "Asangni+Sangni", hi: "असंज्ञी+संज्ञी", gj: "અસંજ્ઞી+સંજ્ઞી" },
+          {
+            en: "ASangni + sangni",
+            hi: "असंज्ञी + संज्ञी",
+            gj: "અસંજ્ઞી + સંજ્ઞી",
+          },
           "9/10",
           "5/6",
+        ],
+        [
+          {
+            en: "",
+            hi: "",
+            gj: "",
+          },
+          7,
+          {
+            en: "",
+            hi: "",
+            gj: "",
+          },
+          "",
+          "",
         ],
       ],
       footer: {
         en: "7 Paryapt + 7 Aparyapt = 14",
         hi: "7 पर्याप्त + 7 अपर्याप्त = 14",
-        gj: "7 પર્યાપ્ત + 7 અપર્યાપ્ત = 14",
+        gj: "પર્યાપ્ત + 7 અપર્યાપ્ત = 14",
       },
     },
   },
@@ -885,35 +1158,33 @@ window.JEEV_TEXT = {
   },
 };
 
+/* Fills every text on the pages from JEEV_TEXT.
+   An English span carries data-text="section.path" (for example "praan.text.0"); this script
+   writes the English, Hindi and Gujarati of that entry into the span and its two siblings.
+   Edit the text here only: the HTML files hold no typed text. */
 (function () {
-  var map = {};
-
-  function collect(node) {
-    if (Array.isArray(node)) {
-      node.forEach(collect);
-      return;
-    }
-    if (node && typeof node === "object") {
-      if (typeof node.en === "string") {
-        map[node.en] = node;
-        return;
+  function lookup(path) {
+    var node = window.JEEV_TEXT;
+    var parts = path.split(".");
+    for (var i = 0; i < parts.length; i++) {
+      if (node === undefined || node === null) {
+        return null;
       }
-      Object.keys(node).forEach(function (key) {
-        collect(node[key]);
-      });
+      node = node[parts[i]];
     }
+    return node && typeof node.en === "string" ? node : null;
   }
-  collect(window.JEEV_TEXT);
 
   window.populateLanguages = function () {
-    var spans = document.querySelectorAll(".english");
+    var spans = document.querySelectorAll(".english[data-text]");
     for (var i = 0; i < spans.length; i++) {
-      var item = map[spans[i].innerHTML];
+      var item = lookup(spans[i].getAttribute("data-text"));
       if (!item) {
         continue;
       }
       var hindi = spans[i].parentNode.querySelector(":scope > .hindi");
       var gujrati = spans[i].parentNode.querySelector(":scope > .gujrati");
+      spans[i].innerHTML = item.en;
       if (hindi) {
         hindi.innerHTML = item.hi;
       }
@@ -923,9 +1194,8 @@ window.JEEV_TEXT = {
     }
   };
 
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", window.populateLanguages);
-  } else {
-    window.populateLanguages();
-  }
+  /* the scripts sit at the end of <body>, so the spans already exist: fill them now,
+     before the page scripts run, and once more when the document is complete */
+  window.populateLanguages();
+  document.addEventListener("DOMContentLoaded", window.populateLanguages);
 })();

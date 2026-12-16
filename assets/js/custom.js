@@ -87,7 +87,7 @@ document.querySelectorAll('#language input[type="radio"]').forEach(function (inp
 });
 
 var SOUND_HOME_BACK = ".home-btn, .t-home, .home-pill, .pranam-back, #backBtn, #praanBack, #parBack, #tBack, #tTblBack";
-var SOUND_TOPIC = ".side-tab, .t-rock, .p-type, .p-pill, .pill, .menu-pill, .p-pa-pill";
+var SOUND_TOPIC = ".side-tab, .shortcut, .t-rock, .p-type, .p-pill, .pill, .menu-pill, .next-pill, .p-pa-pill";
 var SOUND_NAV = ".arrow-prev, .arrow-next, #charsPrev, #charsNext, #parPrev, #parNext, #tPrev, #tNext";
 var SOUND_BUTTON = ".t-tbl-btn, .t-arrow-btn, #chevronBtn";
 var SOUND_START = "#startBtn";

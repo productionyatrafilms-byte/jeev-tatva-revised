@@ -15,6 +15,7 @@ const SWIPER_OPTIONS = {
 
 const tCaps = {
     sansari: new Swiper(".t-capsw-sansari", { slidesPerView: 1, speed: 600, allowTouchMove: false }),
+    sukshma: new Swiper(".t-capsw-sukshma", { slidesPerView: 1, speed: 600, allowTouchMove: false }),
     panch: new Swiper(".t-capsw-panch", { slidesPerView: 1, speed: 600, allowTouchMove: false }),
 };
 
@@ -43,12 +44,39 @@ function syncCaptions() {
 
 function syncArrows() {
     const swiper = tSwipers[currentScreen()];
+    syncNextPills();
     if (!swiper) {
         return;
     }
     tPrev.classList.toggle("is-disabled", swiper.isBeginning);
     tNext.classList.toggle("is-disabled", swiper.isEnd);
 }
+
+// next-topic pills on the last slide: Sansari -> Sukshma -> Sangni and Asangni -> Paryapta and Aparyapta
+const tNextPills = {
+    sansari: document.getElementById("tNextSukshma"),
+    sukshma: document.getElementById("tNextPanch"),
+    panch: document.getElementById("tNextPa"),
+};
+const tNextTargets = { sansari: "sukshma", sukshma: "panch", panch: "pa" };
+
+function syncNextPills() {
+    const screen = currentScreen();
+    const inner = tStage.getAttribute("data-state") === "inner";
+    Object.keys(tNextPills).forEach(function (key) {
+        tNextPills[key].classList.toggle("is-visible", inner && screen === key && tSwipers[key].isEnd);
+    });
+}
+
+Object.keys(tNextPills).forEach(function (key) {
+    tNextPills[key].addEventListener("click", function (event) {
+        event.preventDefault();
+        // straight to the next topic (no zoom replay); Back still returns to the landing screen
+        tHistory.length = 0;
+        tHistory.push("none");
+        setTypes("inner", tNextTargets[key]);
+    });
+});
 
 Object.keys(tCaps).forEach(function (key) {
     tSwipers[key].controller.control = tCaps[key];
@@ -172,6 +200,7 @@ syncArrows();
 // only the video on screen plays
 const typeVideos = {
     sansari: document.querySelectorAll(".t-sw-sansari .t-video"),
+    sukshma: document.querySelectorAll(".t-sw-sukshma .t-video"),
     panch: document.querySelectorAll(".t-sw-panch .t-video"),
 };
 

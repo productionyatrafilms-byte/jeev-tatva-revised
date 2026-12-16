@@ -71,6 +71,7 @@ function setPj(index) {
         panel.style.transform = "translateX(" + (i - pjIndex) * 100 + "%)";
     });
     syncArrows();
+    document.dispatchEvent(new CustomEvent("par-pj-change"));
 }
 
 function activeSwiper() {
@@ -207,3 +208,125 @@ function syncPaVideos() {
 
 new MutationObserver(syncPaVideos).observe(parStage, { attributes: true, attributeFilter: ["data-state", "data-screen"] });
 syncPaVideos();
+
+
+// Characteristics screen: the picture and the text follow the active slide; only that picture plays
+const chMedia = document.querySelectorAll(".p-ch-media");
+const chCaptions = document.querySelectorAll(".p-caption-ch");
+
+function syncChMedia() {
+    const onCh = parStage.getAttribute("data-state") === "slides" && parStage.getAttribute("data-screen") === "ch";
+    chCaptions.forEach(function (caption, index) {
+        caption.classList.toggle("is-active", index === chSwiper.activeIndex);
+    });
+    chMedia.forEach(function (media, index) {
+        const active = onCh && index === chSwiper.activeIndex;
+        if (media.tagName === "IMG") {
+            // GIF: loaded when its slide opens, dropped afterwards so it restarts from the first frame
+            if (active) {
+                if (media.getAttribute("src") !== media.getAttribute("data-src")) {
+                    media.setAttribute("src", media.getAttribute("data-src"));
+                }
+            } else {
+                media.removeAttribute("src");
+            }
+        } else if (active) {
+            media.preload = "auto";
+            const playing = media.play();
+            if (playing && playing.catch) {
+                playing.catch(function () {});
+            }
+        } else {
+            media.pause();
+        }
+    });
+}
+
+chSwiper.on("slideChange", syncChMedia);
+new MutationObserver(syncChMedia).observe(parStage, { attributes: true, attributeFilter: ["data-state", "data-screen"] });
+syncChMedia();
+
+
+// Types of Paryapti screen: the picture and the text follow the active slide; only that video plays
+const ptMedia = document.querySelectorAll(".p-pt-media");
+const ptCaptions = document.querySelectorAll(".p-caption-pt");
+
+function syncPtMedia() {
+    const onPoints = parStage.getAttribute("data-state") === "slides" && parStage.getAttribute("data-screen") === "points";
+    ptCaptions.forEach(function (caption, index) {
+        caption.classList.toggle("is-active", index === parSwiper.activeIndex);
+    });
+    ptMedia.forEach(function (media, index) {
+        if (onPoints && index === parSwiper.activeIndex) {
+            media.preload = "auto";
+            const playing = media.play();
+            if (playing && playing.catch) {
+                playing.catch(function () {});
+            }
+        } else {
+            media.pause();
+        }
+    });
+}
+
+parSwiper.on("slideChange", syncPtMedia);
+new MutationObserver(syncPtMedia).observe(parStage, { attributes: true, attributeFilter: ["data-state", "data-screen"] });
+syncPtMedia();
+
+
+// next-topic pills: Characteristics -> Paryapti and Jeev -> 6 Types of Paryapti -> Paryapta and Aparyapta -> Types of Jeev.
+// Like the Next pills on Praan they follow the original navigation: the page is put back on the menu
+// (without animating) and then moves forward exactly as the menu pill would, so Back returns to the menu.
+const nextPj = document.getElementById("nextPj");
+const nextTypes = document.getElementById("nextTypes");
+const nextPa = document.getElementById("nextPa");
+const nextApa = document.getElementById("nextApa");
+const nextJeevTypes = document.getElementById("nextJeevTypes");
+
+function viaMenu(then) {
+    parStage.classList.add("no-transition");
+    history.length = 0;
+    history.push(["intro", "points"]);
+    setParState("menu", "points");
+    void parStage.offsetWidth;
+    parStage.classList.remove("no-transition");
+    void parStage.offsetWidth;
+    then();
+}
+
+function syncNextPills() {
+    const state = parStage.getAttribute("data-state");
+    const screen = parStage.getAttribute("data-screen");
+    const onSlides = state === "slides";
+    nextPj.classList.toggle("is-visible", onSlides && screen === "ch" && chSwiper.isEnd);
+    nextTypes.classList.toggle("is-visible", onSlides && screen === "pjt" && pjIndex === PJ_LAST);
+    nextPa.classList.toggle("is-visible", onSlides && screen === "points" && parSwiper.isEnd);
+    nextApa.classList.toggle("is-visible", onSlides && screen === "pa1");
+    nextJeevTypes.classList.toggle("is-visible", onSlides && screen === "pa2");
+}
+
+nextPj.addEventListener("click", function (event) {
+    event.preventDefault();
+    viaMenu(MENU_TARGETS["p-pill-2"]);
+});
+
+nextTypes.addEventListener("click", function (event) {
+    event.preventDefault();
+    viaMenu(MENU_TARGETS["p-pill-3"]);
+});
+
+nextPa.addEventListener("click", function (event) {
+    event.preventDefault();
+    viaMenu(MENU_TARGETS["p-pill-4"]);
+});
+
+parSwiper.on("slideChange", syncNextPills);
+chSwiper.on("slideChange", syncNextPills);
+document.addEventListener("par-pj-change", syncNextPills);
+new MutationObserver(syncNextPills).observe(parStage, { attributes: true, attributeFilter: ["data-state", "data-screen"] });
+syncNextPills();
+
+nextApa.addEventListener("click", function (event) {
+    event.preventDefault();
+    goTo("slides", "pa2");
+});

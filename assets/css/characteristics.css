@@ -43,7 +43,7 @@ body {
 }
 
 .layer-sky,
-.points-circle,
+.sun,
 .layer-hills,
 .layer-trees,
 .layer-foliage,
@@ -53,7 +53,9 @@ body {
 .home-btn,
 .arrow-next,
 .arrow-prev,
-.side-tab {
+.visual-box,
+.text-box,
+.shortcuts {
     position: absolute;
     height: auto;
     line-height: 0;
@@ -68,48 +70,10 @@ body {
     filter: blur(0.1042vw);
 }
 
-/* ---------- Slider inside the circle ---------- */
-
-.points-circle {
-    border-radius: 50%;
-    overflow: hidden;
-}
-
-.points-swiper {
-    position: absolute;
-    left: 0;
-    right: 0;
-    top: 0;
-    bottom: 0;
-}
-
-.points-swiper .swiper-slide {
-    width: 125.2%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding-bottom: 5.4688vw;
-    line-height: normal;
-}
-
-.slide-text {
-    text-align: center;
-    white-space: nowrap;
-    font-family: "Passion One", "Impact", sans-serif;
-    font-size: 2.5vw;
-    line-height: 3.0208vw;
-    color: var(--slide-text);
-}
-
-.slide-text-wrap {
-    width: 82.1%;
-    white-space: normal;
-}
-
 /* ---------- Title plate ---------- */
 
 .title-plate {
-    padding: 1.0938vw 0;
+    padding: 0.625vw 0;
     border-radius: 3.75vw;
     background: radial-gradient(farthest-side at 50% 50%, rgba(251, 222, 174, 0.89) 0%, rgba(255, 249, 240, 0.97) 27.404%, rgba(251, 232, 200, 0.985) 74.519%, rgba(248, 216, 160, 1) 96.635%);
     box-shadow: 0 0.2083vw 0.2083vw rgba(0, 0, 0, 0.25);
@@ -143,140 +107,19 @@ body {
     pointer-events: none;
 }
 
-/* ---------- Side tabs ---------- */
-
-.side-tab {
-    display: block;
-    overflow: hidden;
-    filter: drop-shadow(0 0.2083vw 0.1042vw rgba(0, 0, 0, 0.25));
-    text-decoration: none;
-}
-
-.tab-inner {
-    position: relative;
-    display: flow-root;
-    width: 100%;
-    transition: transform 0.5s ease;
-}
-
-.side-tab:hover .tab-inner,
-.side-tab:focus-visible .tab-inner {
-    transform: translateX(-58.0645%);
-}
-
-.tab-pill {
-    position: absolute;
-    left: 72.85%;
-    right: -64.52%;
-    top: 0;
-    bottom: 0.13%;
-    background-color: #ffffff;
-    border-radius: 1.9766vw 0 0 1.9766vw;
-}
-
-.tab-circle {
-    position: relative;
-    width: 3.3385vw;
-    margin: 0.3073vw 0 0.3125vw 12.0781vw;
-}
-
-.tab-number {
-    position: absolute;
-    left: 13.6573vw;
-    top: 1.9198vw;
-    transform: translate(-50%, -50%);
-    font-family: "Momo Trust Display", "Arial Black", sans-serif;
-    font-size: 1.875vw;
-    line-height: 1.6146vw;
-    color: var(--tab-number);
-}
-
-.tab-label {
-    position: absolute;
-    left: 100.32%;
-    top: 17.11%;
-    bottom: 9.21%;
-    width: 55.16%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    font-family: "Passion One", "Impact", sans-serif;
-    font-size: 1.875vw;
-    line-height: 1.6vw;
-    color: var(--tab-label);
-}
-
-.tab-label-small {
-    font-size: 1.6667vw;
-    line-height: 1.45vw;
-}
-
 /* ---------- Geometry ---------- */
 
 .layer-sky { left: -1.3542%; top: 0.463%; width: 102.7083%; }
-.points-circle { left: 29.3229%; top: 25.9259%; width: 41.4062%; }
+.sun { left: 29.3229%; top: 25.9259%; width: 41.4062%; }
 .layer-hills { left: -24.1146%; top: -11.5133%; width: 153.4896%; }
 .layer-trees { left: -3.0208%; top: -5.3015%; width: 108.3854%; }
 .layer-foliage { left: -4.7396%; top: -4.9334%; width: 110.0521%; }
 .top-foliage-right { left: 59.6875%; top: -36.7593%; width: 45.7292%; }
 .top-foliage-left { left: -9.9479%; top: -36.6667%; width: 45.7292%; }
-.title-plate { left: 29.375%; top: 10.3704%; width: 41.25%; }
-.home-btn { left: 3.2292%; top: 4.0741%; width: 4.5833%; }
-.arrow-next { left: 75.2604%; top: 51.8519%; width: 5.9948%; }
-.arrow-prev { left: 18.6979%; top: 51.8519%; width: 5.9948%; }
-.side-tab-1 { left: 83.8542%; top: 35.8333%; width: 16.1458%; }
-.side-tab-2 { left: 83.8542%; top: 44.1667%; width: 16.1458%; }
-.side-tab-3 { left: 83.8542%; top: 52.5%; width: 16.1458%; }
-.side-tab-4 { left: 83.8542%; top: 60.8333%; width: 16.1458%; }
-
-/* ---------- Per-tab label geometry ---------- */
-
-.side-tab-1 .tab-label { left: 100.32%; top: 17.11%; bottom: 9.21%; width: 55.16%; }
-.side-tab-2 .tab-label { left: 111.61%; top: 22.37%; bottom: 25%; width: 27.1%; white-space: nowrap; font-size: 1.875vw; line-height: 2.1vw; }
-.side-tab-3 .tab-label { left: 110.97%; top: 22.4%; bottom: 24.97%; width: 36.13%; white-space: nowrap; font-size: 1.875vw; line-height: 2.1vw; }
-.side-tab-4 .tab-label { left: 103.87%; top: 25.03%; bottom: 27.6%; width: 50.65%; white-space: nowrap; font-size: 1.6667vw; line-height: 1.8667vw; }
-
-/* only the visible parts of a tab react to the pointer */
-
-.side-tab {
-    pointer-events: none;
-}
-
-.tab-pill,
-.tab-circle,
-.tab-number,
-.tab-label {
-    pointer-events: auto;
-}
-
-/* ---------- Tab number discs (plain CSS) ---------- */
-
-.tab-circle {
-    display: block;
-    border-radius: 50%;
-}
-
-.tab-circle::before {
-    content: "";
-    display: block;
-    padding-top: 100%;
-}
-
-.tab-circle-1 { background-color: #60e4f5; }
-.tab-circle-2 { background-color: #ffb62e; }
-.tab-circle-3 { background-color: #ff8299; }
-.tab-circle-4 { background-color: #acd977; }
-
-.points-circle {
-    background-color: #fffef7;
-}
-
-.points-circle::before {
-    content: "";
-    display: block;
-    padding-top: 100%;
-}
+.title-plate { left: 29.375%; top: 5.0926%; width: 41.25%; }
+.home-btn { left: 3.4375%; top: 4.0741%; width: 4.1667%; }
+.arrow-next { left: 72.6459%; top: 43.5%; width: 5.5755%; }
+.arrow-prev { left: 21.8308%; top: 43.5%; width: 5.5755%; }
 
 /* ---------- Layer art: frame-sized images inside the original layer boxes ---------- */
 
@@ -323,3 +166,143 @@ body {
 .layer-hills { top: -8.8889%; }
 .layer-trees,
 .layer-foliage { top: -3.3333%; }
+
+/* ---------- Sun stays in place; the overlay fades in over it ---------- */
+
+.sun {
+    pointer-events: none;
+}
+
+.overlay {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    pointer-events: none;
+    opacity: 1;
+    transition: opacity 0.9s ease;
+}
+
+.overlay > * {
+    pointer-events: auto;
+}
+
+.stage:not(.is-ready) .overlay {
+    opacity: 0;
+}
+
+.stage:not(.is-ready) .overlay > * {
+    pointer-events: none;
+}
+
+/* ---------- Visual box (video slider) ---------- */
+
+.visual-box {
+    left: 28.9063%;
+    top: 21.3889%;
+    width: 42.2396%;
+    border-radius: 2.0833vw;
+    overflow: hidden;
+    background-color: #ffffff;
+    box-shadow: 0 0.2083vw 0.3125vw rgba(0, 0, 0, 0.25);
+}
+
+.visual-box::before {
+    content: "";
+    display: block;
+    padding-top: 72.2565%;
+}
+
+.visual-box::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    border: 0.3125vw solid #ffffff;
+    border-radius: 2.0833vw;
+    pointer-events: none;
+    z-index: 2;
+}
+
+.visual-swiper {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+}
+
+.visual-swiper .swiper-slide {
+    position: relative;
+}
+
+.visual-video {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* ---------- Text box ---------- */
+
+.text-box {
+    left: 29.2708%;
+    top: 80%;
+    width: 41.5104%;
+    border-radius: 1.0417vw;
+    overflow: hidden;
+    background-color: #fffce9;
+    box-shadow: 0 0.2083vw 0.2083vw rgba(0, 0, 0, 0.25);
+}
+
+.text-box::before {
+    content: "";
+    display: block;
+    padding-top: 22.2083%;
+}
+
+.text-box::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    border: 0.2604vw solid #d8bd3c;
+    border-radius: 1.0417vw;
+    pointer-events: none;
+    z-index: 2;
+}
+
+.text-swiper {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+}
+
+.text-swiper .swiper-slide {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    line-height: normal;
+    padding: 0 0.8333vw;
+    box-sizing: border-box;
+}
+
+.slide-text {
+    font-family: "Passion One", "Impact", sans-serif;
+    font-size: 1.875vw;
+    line-height: 2.3vw;
+    color: var(--slide-text);
+    white-space: normal;
+    text-wrap: balance;
+}

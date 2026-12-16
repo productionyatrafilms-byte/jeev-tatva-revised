@@ -1,0 +1,112 @@
+/* Left side navigation (shared by Characteristics, Praan, Paryapti, Types) */
+
+.shortcuts {
+    position: absolute;
+    z-index: 12;
+}
+
+.shortcuts {
+    left: 0;
+    top: 34.8148%;
+    width: 16.1458%;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4167vw;
+    line-height: 0;
+}
+
+.shortcut {
+    position: relative;
+    display: block;
+    width: 100%;
+    aspect-ratio: 310 / 76;
+    overflow: hidden;
+    text-decoration: none;
+    filter: drop-shadow(0 0.2083vw 0.1042vw rgba(0, 0, 0, 0.25));
+}
+
+.shortcut-inner {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    transform: translateX(-10.2604vw);
+    transition: transform 0.5s ease;
+}
+
+.shortcut.is-active .shortcut-inner,
+.shortcut:hover .shortcut-inner,
+.shortcut:focus-visible .shortcut-inner {
+    transform: translateX(0);
+}
+
+.shortcut-pill {
+    position: absolute;
+    left: -20vw;
+    top: 0;
+    width: 34.7917vw;
+    bottom: 0;
+    background-color: #ffffff;
+    border-radius: 0 1.9792vw 1.9792vw 0;
+}
+
+.shortcut-circle {
+    position: absolute;
+    left: 11.0417vw;
+    top: 0.1042vw;
+    width: 3.6458vw;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.shortcut-1 .shortcut-circle { background-color: #60e4f5; }
+.shortcut-2 .shortcut-circle { background-color: #ffb62e; }
+.shortcut-3 .shortcut-circle { background-color: #ff8299; }
+.shortcut-4 .shortcut-circle { background-color: #acd977; }
+
+.shortcut-number {
+    font-family: "Momo Trust Display", "Arial Black", sans-serif;
+    font-size: 1.6667vw;
+    line-height: 1.6667vw;
+    color: var(--tab-number);
+}
+
+.shortcut-label {
+    position: absolute;
+    left: 1.5625vw;
+    top: 0;
+    width: 8.9583vw;
+    bottom: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-family: "Passion One", "Impact", sans-serif;
+    font-size: 1.6667vw;
+    line-height: 1.9vw;
+    color: var(--tab-label);
+}
+
+.shortcut-label-small {
+    font-size: 1.1458vw;
+    line-height: 1.25vw;
+}
+
+/* only the visible parts of a tab react to the pointer, so the arrows next to it stay usable */
+.shortcuts {
+    pointer-events: none;
+}
+
+.shortcut {
+    pointer-events: none;
+}
+
+.shortcut-pill,
+.shortcut-circle,
+.shortcut-label {
+    pointer-events: auto;
+}

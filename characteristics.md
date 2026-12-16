@@ -102,3 +102,14 @@ Language pill: the shared global `#langSelect` is kept (project rule: never touc
 2. Rocks/tree-trunk scene removed on request.
 3. Hindi / Gujarati copy for all text (English placeholders used).
 4. Font files for Protest Strike and Momo Trust Display (not downloaded yet).
+
+---
+
+## Update: new Figma layout (rectangular video box)
+
+- The cream circle slider is gone. The Characteristics page is now: sun (static) then overlay.
+- **Sun** (`.sun`, the original 795px circle at 563,280) stays at its original position, no animation. 0.6s after load `.stage.is-ready` is added and the **overlay** (title, home, video box, text box, arrows, left shortcuts) fades in over 0.9s.
+- **Video box** (`.visual-box`, Figma VIDEO 762:7932, 811x586 at 555,231): Swiper of `assets/videos/characteristics/1..4.mp4`. Active slide `preload="auto"` and plays, the rest `preload="none"` and paused.
+- **Text box** (754:7039, 797x177 at 562,864): second Swiper driven by the video Swiper (controller).
+- **Title** (101:51) now at top 55px; **arrows** 107px at x 471 / 1448, y 486; **home** 80x72 at 66,44.
+- **Point shortcuts** (767:8715) moved to the LEFT edge: 4 tabs 310x76, gap 8, from y 376. Active tab expanded; the others slide out on hover.

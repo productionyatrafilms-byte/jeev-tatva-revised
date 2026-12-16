@@ -139,8 +139,7 @@ document.getElementById("menuChars").addEventListener("click", function (event) 
     goTo("chars");
 });
 
-document.getElementById("menuJeev").addEventListener("click", function (event) {
-    event.preventDefault();
+function openJeev() {
     goTo("jeev");
     clearTimeout(tableTimer);
     tableTimer = setTimeout(function () {
@@ -148,7 +147,68 @@ document.getElementById("menuJeev").addEventListener("click", function (event) {
             setPraanState("table");
         }
     }, TABLE_DELAY_MS);
+}
+
+document.getElementById("menuJeev").addEventListener("click", function (event) {
+    event.preventDefault();
+    openJeev();
 });
+
+// next-topic pills: Dravya -> Bhaav -> Characteristics -> Praan and Jeev -> Paryapti
+const nextBhaav = document.getElementById("nextBhaav");
+const nextChars = document.getElementById("nextChars");
+const nextJeev = document.getElementById("nextJeev");
+const nextParyapti = document.getElementById("nextParyapti");
+
+function syncNextPills() {
+    const state = praanStage.getAttribute("data-state");
+    const index = photoSwiper.activeIndex;
+    nextBhaav.classList.toggle("is-visible", state === "slides" && index === TOPIC_RANGE.dravya[1]);
+    nextChars.classList.toggle("is-visible", state === "slides" && index === TOPIC_RANGE.bhaav[1]);
+    nextJeev.classList.toggle("is-visible", state === "chars" && charsSwiper.isEnd);
+    nextParyapti.classList.toggle("is-visible", state === "table");
+}
+
+// A next pill behaves exactly like the original navigation: the stage is put back on the screen
+// the topic is normally opened from (without animating), then it moves forward with the usual
+// animation, so the Back button returns to the same screens as before.
+function viaOrigin(originState, history, then) {
+    praanStage.classList.add("is-snap");
+    stateHistory.length = 0;
+    history.forEach(function (state) {
+        stateHistory.push(state);
+    });
+    setPraanState(originState);
+    void praanStage.offsetWidth;
+    praanStage.classList.remove("is-snap");
+    void praanStage.offsetWidth;
+    then();
+}
+
+nextBhaav.addEventListener("click", function (event) {
+    event.preventDefault();
+    viaOrigin("types", [], function () {
+        openSlides(BHAAV_FIRST_SLIDE);
+    });
+});
+
+nextChars.addEventListener("click", function (event) {
+    event.preventDefault();
+    viaOrigin("menu", ["types"], function () {
+        charsSwiper.slideTo(0, 0);
+        goTo("chars");
+    });
+});
+
+nextJeev.addEventListener("click", function (event) {
+    event.preventDefault();
+    viaOrigin("menu", ["types"], openJeev);
+});
+
+photoSwiper.on("slideChange", syncNextPills);
+charsSwiper.on("slideChange", syncNextPills);
+new MutationObserver(syncNextPills).observe(praanStage, { attributes: true, attributeFilter: ["data-state"] });
+syncNextPills();
 
 
 // only the video on screen plays; the others stay paused so 14 videos never run at once
@@ -157,6 +217,17 @@ const slideVideos = document.querySelectorAll(".photo-video");
 function syncVideos(finished) {
     const onSlides = praanStage.getAttribute("data-state") === "slides";
     slideVideos.forEach(function (video, index) {
+        if (video.tagName === "IMG") {
+            // Dravya slides are GIFs: loaded when their slide opens, dropped afterwards so they restart from the first frame
+            if (onSlides && index === photoSwiper.activeIndex) {
+                if (video.getAttribute("src") !== video.getAttribute("data-src")) {
+                    video.setAttribute("src", video.getAttribute("data-src"));
+                }
+            } else if (finished === true || !onSlides) {
+                video.removeAttribute("src");
+            }
+            return;
+        }
         if (onSlides && index === photoSwiper.activeIndex) {
             video.preload = "auto";
             const playing = video.play();
