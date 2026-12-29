@@ -751,7 +751,7 @@ body {
 .home-btn { left: 3.2292%; top: 4.0741%; width: 4.5833%; }
 .photo-glow { left: 25.776%; top: 16.1019%; width: 47.9271%; }
 .photo-swiper, .chars-swiper { left: 28.9063%; top: 21.3889%; width: 42.2396%; }
-.caption-chars { left: 50.4688%; top: 86.1111%; transform: translate(-50%, -50%); }
+.caption-chars { left: 50.4688%; top: 88%; transform: translate(-50%, -50%); }
 .chart { left: 18.4896%; top: 100.9259%; width: 63.5938%; }
 .stage[data-state="table"] .chart { transform: translateY(-48.3333vw); }
 .chart-panel { left: 5.6511%; top: 24.3108%; width: 93.4097%; }
@@ -761,19 +761,19 @@ body {
 .chart-lines-v2 { left: 6.9558%; top: 92.515%; width: 76.8223%; }
 .chart-total-bar { left: 0%; top: 92.515%; width: 98.9902%; }
 .chart-sr-bar { left: 0%; top: 9.2732%; width: 6.8796%; }
-.chart-head-ekendriya { left: 6.9558%; top: 9.2393%; width: 15.288%; }
-.chart-icon-ekendriya { left: 8.561%; top: 0%; width: 12.0011%; }
-.chart-head-beinderiya { left: 22.3202%; top: 9.2393%; width: 15.288%; }
-.chart-icon-beinderiya { left: 23.9255%; top: 0%; width: 12.0011%; }
-.chart-head-teindriya { left: 37.5921%; top: 9.2393%; width: 15.288%; }
-.chart-icon-teindriya { left: 39.1974%; top: 0%; width: 12.0011%; }
-.chart-head-chaurindriya { left: 53.0491%; top: 9.2393%; width: 15.288%; }
-.chart-icon-chaurindriya { left: 54.6544%; top: 0%; width: 12.0011%; }
-.chart-head-asangni-panchendriya { left: 68.2228%; top: 9.2393%; width: 15.288%; }
-.chart-icon-asangni-panchendriya { left: 69.828%; top: 0%; width: 12.0011%; }
-.chart-head-sangni-panchendriya { left: 82.801%; top: 9.2393%; width: 15.288%; }
-.chart-icon-sangni-panchendriya { left: 84.4062%; top: 0%; width: 12.0011%; }
-.chart-text-0 { left: 14.5233%; top: 21.9887%; font-size: 1.5625vw; line-height: 1.875vw; color: #ffffff; }
+.chart-head-ekendriya { left: 7.07%; top: 9.2393%; width: 14.93%; }
+.chart-icon-ekendriya { left: 8.54%; top: 0%; width: 12.0011%; }
+.chart-head-beinderiya { left: 22.41%; top: 9.2393%; width: 14.93%; }
+.chart-icon-beinderiya { left: 23.87%; top: 0%; width: 12.0011%; }
+.chart-head-teindriya { left: 37.74%; top: 9.2393%; width: 14.93%; }
+.chart-icon-teindriya { left: 39.20%; top: 0%; width: 12.0011%; }
+.chart-head-chaurindriya { left: 53.07%; top: 9.2393%; width: 14.93%; }
+.chart-icon-chaurindriya { left: 54.54%; top: 0%; width: 12.0011%; }
+.chart-head-asangni-panchendriya { left: 68.40%; top: 9.2393%; width: 14.93%; }
+.chart-icon-asangni-panchendriya { left: 69.87%; top: 0%; width: 12.0011%; }
+.chart-head-sangni-panchendriya { left: 83.73%; top: 9.2393%; width: 14.93%; }
+.chart-icon-sangni-panchendriya { left: 85.20%; top: 0%; width: 12.0011%; }
+.chart-text-0 { left: 14.54%; top: 21.9887%; font-size: 1.5625vw; line-height: 1.875vw; color: #ffffff; }
 .chart-text-0 { width: 10.0901%; }
 .chart-text-1 { left: 3.6036%; top: 29.9499%; font-size: 1.875vw; line-height: 2.25vw; color: #ffffff; }
 .chart-text-2 { left: 3.6446%; top: 37.594%; font-size: 1.875vw; line-height: 2.25vw; color: #ffffff; }
@@ -794,16 +794,16 @@ body {
 .chart-text-16 { left: 60.5242%; top: 96.8672%; font-size: 1.875vw; line-height: 2.25vw; color: #ffffff; }
 .chart-text-17 { left: 76.0852%; top: 96.8672%; font-size: 1.875vw; line-height: 2.25vw; color: #ffffff; }
 .chart-text-18 { left: 91.1957%; top: 96.8672%; font-size: 1.875vw; line-height: 2.25vw; color: #ffffff; }
-.chart-text-19 { left: 29.8935%; top: 21.9925%; font-size: 1.5625vw; line-height: 1.875vw; color: #ffffff; }
+.chart-text-19 { left: 29.87%; top: 21.9925%; font-size: 1.5625vw; line-height: 1.875vw; color: #ffffff; }
 .chart-text-19 { width: 12.285%; }
-.chart-text-20 { left: 45.2907%; top: 21.9925%; font-size: 1.5625vw; line-height: 1.875vw; color: #ffffff; }
+.chart-text-20 { left: 45.20%; top: 21.9925%; font-size: 1.5625vw; line-height: 1.875vw; color: #ffffff; }
 .chart-text-20 { width: 15.3972%; }
-.chart-text-21 { left: 60.6061%; top: 21.9925%; font-size: 1.5625vw; line-height: 1.875vw; color: #ffffff; }
+.chart-text-21 { left: 60.54%; top: 21.9925%; font-size: 1.5625vw; line-height: 1.875vw; color: #ffffff; }
 .chart-text-21 { width: 14.9058%; }
-.chart-text-22 { left: 75.9623%; top: 21.9925%; font-size: 0.9896vw; line-height: 1.1458vw; color: #ffffff; }
-.chart-text-22 { width: 15.4791%; }
-.chart-text-23 { left: 91.4005%; top: 21.9925%; font-size: 0.9896vw; line-height: 1.1458vw; color: #ffffff; }
-.chart-text-23 { width: 17.199%; }
+.chart-text-22 { left: 75.87%; top: 21.9925%; font-size: 0.9896vw; line-height: 1.1458vw; color: #ffffff; }
+.chart-text-22 { width: 14.2%; }
+.chart-text-23 { left: 91.20%; top: 21.9925%; font-size: 0.9896vw; line-height: 1.1458vw; color: #ffffff; }
+.chart-text-23 { width: 14.2%; }
 .chart-text-24 { left: 14.3325%; top: 29.9499%; font-size: 1.25vw; line-height: 1.5vw; color: #b71f1f; }
 .chart-text-25 { left: 14.2916%; top: 36.5915%; font-size: 1.25vw; line-height: 1.5vw; color: #b71f1f; }
 .chart-text-26 { left: 14.2916%; top: 43.2331%; font-size: 1.25vw; line-height: 1.5vw; color: #b71f1f; }
@@ -851,8 +851,8 @@ body {
 
 .caption-chars[data-slide="0"] { width: 29.7917%; }
 .caption-chars[data-slide="1"] { width: 29.7917%; }
-.caption-chars[data-slide="2"] { width: 25.625%; }
-.caption-chars[data-slide="3"] { width: 25.625%; }
+.caption-chars[data-slide="2"] { width: 29.7917%; }
+.caption-chars[data-slide="3"] { width: 29.7917%; }
 
 .sun {
     border-radius: 50%;

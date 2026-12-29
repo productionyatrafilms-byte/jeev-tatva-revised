@@ -89,11 +89,15 @@
     font-size: 1.6667vw;
     line-height: 1.9vw;
     color: var(--tab-label);
+    opacity: 0;
+    transition: opacity 0.5s ease;
 }
 
-.shortcut-label-small {
-    font-size: 1.1458vw;
-    line-height: 1.25vw;
+/* a closed tab shows only its number, so no part of a long label peeks in from the edge */
+.shortcut.is-active .shortcut-label,
+.shortcut:hover .shortcut-label,
+.shortcut:focus-visible .shortcut-label {
+    opacity: 1;
 }
 
 /* only the visible parts of a tab react to the pointer, so the arrows next to it stay usable */

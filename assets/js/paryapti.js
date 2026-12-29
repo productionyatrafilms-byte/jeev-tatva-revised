@@ -274,11 +274,11 @@ new MutationObserver(syncPtMedia).observe(parStage, { attributes: true, attribut
 syncPtMedia();
 
 
-// next-topic pills: Characteristics -> Paryapti and Jeev -> 6 Types of Paryapti -> Paryapta and Aparyapta -> Types of Jeev.
+// next-topic pills: 6 Types of Paryapti -> Characteristics -> Paryapti and Jeev -> Paryapta and Aparyapta -> Types of Jeev.
 // Like the Next pills on Praan they follow the original navigation: the page is put back on the menu
 // (without animating) and then moves forward exactly as the menu pill would, so Back returns to the menu.
 const nextPj = document.getElementById("nextPj");
-const nextTypes = document.getElementById("nextTypes");
+const nextCh = document.getElementById("nextCh");
 const nextPa = document.getElementById("nextPa");
 const nextApa = document.getElementById("nextApa");
 const nextJeevTypes = document.getElementById("nextJeevTypes");
@@ -299,8 +299,8 @@ function syncNextPills() {
     const screen = parStage.getAttribute("data-screen");
     const onSlides = state === "slides";
     nextPj.classList.toggle("is-visible", onSlides && screen === "ch" && chSwiper.isEnd);
-    nextTypes.classList.toggle("is-visible", onSlides && screen === "pjt" && pjIndex === PJ_LAST);
-    nextPa.classList.toggle("is-visible", onSlides && screen === "points" && parSwiper.isEnd);
+    nextCh.classList.toggle("is-visible", onSlides && screen === "points" && parSwiper.isEnd);
+    nextPa.classList.toggle("is-visible", onSlides && screen === "pjt" && pjIndex === PJ_LAST);
     nextApa.classList.toggle("is-visible", onSlides && screen === "pa1");
     nextJeevTypes.classList.toggle("is-visible", onSlides && screen === "pa2");
 }
@@ -310,9 +310,9 @@ nextPj.addEventListener("click", function (event) {
     viaMenu(MENU_TARGETS["p-pill-2"]);
 });
 
-nextTypes.addEventListener("click", function (event) {
+nextCh.addEventListener("click", function (event) {
     event.preventDefault();
-    viaMenu(MENU_TARGETS["p-pill-3"]);
+    viaMenu(MENU_TARGETS["p-pill-1"]);
 });
 
 nextPa.addEventListener("click", function (event) {

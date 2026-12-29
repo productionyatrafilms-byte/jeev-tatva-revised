@@ -8,7 +8,7 @@ window.JEEV_TEXT = {
       {
         en: "Characteristics of Jeev",
         hi: "जीव के लक्षण",
-        gj: "જીવનાં લક્ષણો",
+        gj: "જીવના લક્ષણો",
       },
       { en: "Praan", hi: "प्राण", gj: "પ્રાણ" },
       { en: "Paryapti", hi: "पर्याप्ति", gj: "પર્યાપ્તિ" },
@@ -39,7 +39,7 @@ window.JEEV_TEXT = {
         gj: "જીવના પ્રકાર",
       },
       {
-        en: "Jeev Tatv",
+        en: "Jeev Tattva",
         hi: "जीव तत्त्व",
         gj: "જીવ તત્ત્વ",
       },
@@ -76,7 +76,7 @@ window.JEEV_TEXT = {
       {
         en: "Characteristics of Jeev",
         hi: "जीव के लक्षण",
-        gj: "જીવનાં લક્ષણો",
+        gj: "જીવના લક્ષણો",
       },
     ],
   },
@@ -387,7 +387,7 @@ window.JEEV_TEXT = {
         },
         {
           jeev: {
-            en: "Asangni Panchendriya: (Jeev that do not have a mind)",
+            en: "Asangni Panchendriya: (Jeev that do not<br>have a mind)",
             hi: "असंज्ञी पंचेन्द्रिय : (जिन जीवों के पास मन नहीं होता)",
             gj: "અસંજ્ઞી પંચેન્દ્રિય : (જે જીવો પાસે મન હોતું નથી)",
           },
@@ -522,9 +522,9 @@ window.JEEV_TEXT = {
         gj: "શરીર પર્યાપ્તિ :",
       },
       {
-        en: "Body acquiring ability Power through which the Jeev converts the food pudgal into body (blood, flesh, bones, etc)",
-        hi: "शरीर ग्रहण करने की क्षमता जिस शक्ति से जीव अन्न पुद्गल को शरीर (रक्त, मांस, हड्डी आदि) में परिवर्तित करता है",
-        gj: "શરીર ગ્રહણ કરવાની ક્ષમતા. જે શક્તિથી જીવ અન્ન પુદ્ગલને શરીરમાં (રક્ત, માંસ, હાડકાં વગેરે)માં પરિવર્તિત કરે છે.",
+        en: "Body acquiring ability<br>Power through which the Jeev converts the food pudgal into body (blood, flesh, bones, etc)",
+        hi: "शरीर ग्रहण करने की क्षमता<br>जिस शक्ति से जीव अन्न पुद्गल को शरीर (रक्त, मांस, हड्डी आदि) में परिवर्तित करता है",
+        gj: "શરીર ગ્રહણ કરવાની ક્ષમતા.<br>જે શક્તિથી જીવ અન્ન પુદ્ગલને શરીર (રક્ત, માંસ, હાડકાં વગેરે)માં પરિવર્તિત કરે છે.",
       },
       {
         en: "Senses (Indriya Paryapti) :",
@@ -533,8 +533,8 @@ window.JEEV_TEXT = {
       },
       {
         en: "Senses Acquiring ability<br>Power through which the Jeev uses bodily matter/pudgal to create/acquire five senses",
-        hi: "इन्द्रियाँ  ग्रहण करने की क्षमता<br>वह शक्ति, जिससे जीव देह के पदार्थ/पुद्गल का प्रयोग करके पाँचों इन्द्रियों का निर्माण करता है",
-        gj: "ઇન્દ્રિયોને ગ્રહણ કરવાની ક્ષમતા.<br>એવી શક્તિ, જેનાથી જીવ શરીરના પદાર્થ/પુદ્ગલનો ઉપયોગ કરીને પાંચે ઇન્દ્રિયોનું નિર્માણ કરે છે.",
+        hi: " वह शक्ति, जिससे जीव देह के पदार्थ/पुद्गल का प्रयोग करके पाँचों इन्द्रियों का निर्माण करता है",
+        gj: "એવી શક્તિ, જેનાથી જીવ શરીરના પદાર્થ/પુદ્ગલનો ઉપયોગ કરીને પાંચે ઇન્દ્રિયોનું નિર્માણ કરે છે.",
       },
       {
         en: "Respiration<br>(Shwasoshwas Paryapti)",
@@ -544,7 +544,7 @@ window.JEEV_TEXT = {
       {
         en: "Power through which the Jeev acquires the respiration related matter (pudgal), performs respiration & discards the pudgal. Respiration can be performed through lungs as well as through body Ex. : Plants",
         hi: "ऐसी शक्ति, जिससे जीव श्वसन संबंधी पुद्गल को ग्रहण करता है, श्वसन करता है और पुद्गल को त्याग देता है। श्वसन फेफड़ों के साथ-साथ शरीर के माध्यम से भी किया जा सकता है। उदाहरण : पौधे",
-        gj: "એવી શક્તિ, જેનાથી જીવ શ્વસન સંબંધિત પુદ્ગલને ગ્રહણ કરે છે, શ્વસન કરે છે અને પુદ્ગલનો ત્યાગ કરે છે. શ્વસન ફેફસાં દ્વારા તેમજ શરીર દ્વારા કરી શકાય છે. ઉદાહરણ : છોડ.",
+        gj: "એવી શક્તિ, જેનાથી જીવ શ્વસન સંબંધિત પુદ્ગલને ગ્રહણ કરે છે, શ્વસન કરે છે અને પુદ્ગલનો ત્યાગ કરે છે.શ્વસન કરે છે અને પુદ્ગલનો ત્યાગ કરે છે. શ્વસન ફેફસાં દ્વારા તેમજ શરીર દ્વારા કરી શકાય છે. ઉદાહરણ : છોડ.",
       },
       {
         en: "Speech (Bhasha Paryapti):",
@@ -568,7 +568,7 @@ window.JEEV_TEXT = {
       },
       {
         en: "Every Jeev completes at least first three Paryapti",
-        hi: "प्रत्येक जीव कम से कम प्रथम तीन पर्याप्ति  पर्याप्तियाँ पूर्ण करता है",
+        hi: "प्रत्येक जीव कम से कम प्रथम तीन पर्याप्तियाँ पूर्ण करता है",
         gj: "પ્રત્યેક જીવ ઓછામાં ઓછી પ્રથમ ત્રણ પર્યાપ્તિઓ પૂર્ણ કરે છે",
       },
       {
@@ -1027,9 +1027,9 @@ window.JEEV_TEXT = {
           gj: "પ્રકાર",
         },
         {
-          en: "Types Name",
+          en: "Names of the Types",
           hi: "प्रकारों के नाम",
-          gj: "પ્રકારોનાં નામ",
+          gj: "પ્રકારોના નામ",
         },
         {
           en: "Praan",

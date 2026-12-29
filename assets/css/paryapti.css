@@ -989,12 +989,12 @@ body {
 .stage[data-state="table"] .p-title-b { left: 32.0312%; top: 4.0741%; font-size: 1.7708vw; line-height: 3.0521vw; }
 .p-intro { left: 17.8125%; top: 20.1852%; width: 64.1146%; font-size: 2.3958vw; line-height: 2.8125vw; }
 .stage:not([data-state="intro"]) .p-intro { left: 19.8%; top: 23.4259%; width: 60.4%; font-size: 2.0833vw; line-height: 2.5vw; }
-.p-pill-1 { left: -24.4792%; top: 42.4074%; width: 23.2292%; }
-.stage:not([data-state="intro"]) .p-pill-1 { transform: translate(167.2645%, 0); }
+.p-pill-1 { left: -24.4792%; top: 60.7407%; width: 23.2292%; }
+.stage:not([data-state="intro"]) .p-pill-1 { transform: translate(151.3453%, 0); }
 .p-pill-2 { left: 100.5208%; top: 42.4074%; width: 23.2292%; }
 .stage:not([data-state="intro"]) .p-pill-2 { transform: translate(-163.9010%, 0); }
-.p-pill-3 { left: -24.4792%; top: 60.7407%; width: 23.2292%; }
-.stage:not([data-state="intro"]) .p-pill-3 { transform: translate(151.3453%, 0); }
+.p-pill-3 { left: -24.4792%; top: 42.4074%; width: 23.2292%; }
+.stage:not([data-state="intro"]) .p-pill-3 { transform: translate(167.2645%, 0); }
 .p-pill-4 { left: 100.5208%; top: 60.7407%; width: 23.2292%; }
 .stage:not([data-state="intro"]) .p-pill-4 { transform: translate(-147.9819%, 0); }
 .p-type-1 { left: 45.1198%; top: 98%; width: 9.0188%; }
@@ -1386,14 +1386,18 @@ body {
 }
 
 .p-next-pill-pj,
-.p-next-pill-types,
+.p-next-pill-ch,
 .p-next-pill-pa,
 .p-next-pill-apa,
 .p-next-pill-jeev { left: 73.5%; top: 46.5%; width: 20%; }
-.p-next-pill-types { left: 80.5%; top: 46.9%; width: 18%; }
+.p-next-pill-pa { left: 80.5%; top: 46.9%; width: 18%; }
 .p-next-pill-jeev { top: 46.5%; }
 
 /* Paryapti only: the current point of the left navigation stays closed like the others (it opens on hover) */
 .shortcut.is-active:not(:hover):not(:focus-visible) .shortcut-inner {
     transform: translateX(-10.2604vw);
+}
+
+.shortcut.is-active:not(:hover):not(:focus-visible) .shortcut-label {
+    opacity: 0;
 }
